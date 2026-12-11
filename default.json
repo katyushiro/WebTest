@@ -1,0 +1,3785 @@
+{
+  "name": "Bộ từ vựng tiếng Anh",
+  "cards": [
+    {
+      "id": "1797002062110cyof7f7svy50",
+      "front": "baby",
+      "back": "(n) em bé"
+    },
+    {
+      "id": "1797002062111go0vjz8zzki1",
+      "front": "toddler",
+      "back": "(n) trẻ tập đi"
+    },
+    {
+      "id": "1797002062111tbgbc33anfa2",
+      "front": "teenager",
+      "back": "(n) thiếu niên"
+    },
+    {
+      "id": "1797002062111tddi06fl7q3",
+      "front": "adult",
+      "back": "(n) người lớn"
+    },
+    {
+      "id": "179700206211195tih8xsaso4",
+      "front": "middle-aged",
+      "back": "(adj) trung niên"
+    },
+    {
+      "id": "1797002062111eaipbn6vazs5",
+      "front": "elderly",
+      "back": "(adj) cao tuổi"
+    },
+    {
+      "id": "1797002062111021vkctbyoj36",
+      "front": "cousin",
+      "back": "(n) anh chị em họ"
+    },
+    {
+      "id": "1797002062111fj0iucwqm1d7",
+      "front": "grandson",
+      "back": "(n) cháu trai (nội/ngoại)"
+    },
+    {
+      "id": "1797002062111q7eblzf6phj8",
+      "front": "granddaughter",
+      "back": "(n) cháu gái (nội/ngoại)"
+    },
+    {
+      "id": "1797002062111r2h6yih5kb9",
+      "front": "grandparents",
+      "back": "(n) ông bà"
+    },
+    {
+      "id": "1797002062111xjj65qz0hp10",
+      "front": "nephew",
+      "back": "(n) cháu trai (con của anh chị em)"
+    },
+    {
+      "id": "1797002062111mfslpxplj311",
+      "front": "niece",
+      "back": "(n) cháu gái (con của anh chị em)"
+    },
+    {
+      "id": "17970020621112esv6pp2el712",
+      "front": "sibling",
+      "back": "(n) anh chị em ruột"
+    },
+    {
+      "id": "1797002062111ltrguxbftzt13",
+      "front": "relative",
+      "back": "(n) họ hàng"
+    },
+    {
+      "id": "17970020621110f3vpm91797814",
+      "front": "aunt",
+      "back": "(n) cô, dì, thím, mợ"
+    },
+    {
+      "id": "1797002062111c8oyrioaxeb15",
+      "front": "uncle",
+      "back": "(n) chú, bác, cậu, dượng"
+    },
+    {
+      "id": "1797002062111frvc05fdri16",
+      "front": "neighbour",
+      "back": "(n) hàng xóm"
+    },
+    {
+      "id": "17970020621110nyhrooca8hi17",
+      "front": "twin",
+      "back": "(n) sinh đôi"
+    },
+    {
+      "id": "1797002062111v505us258te18",
+      "front": "identical twins",
+      "back": "(n) cặp sinh đôi giống hệt"
+    },
+    {
+      "id": "179700206211138v2e9oi4um19",
+      "front": "adopt",
+      "back": "(v) nhận nuôi; tiếp nhận, vay mượn"
+    },
+    {
+      "id": "1797002062111gut8pk2l6ee20",
+      "front": "adoption",
+      "back": "(n) sự nhận nuôi"
+    },
+    {
+      "id": "1797002062111i64bharxz721",
+      "front": "adoptive",
+      "back": "(adj) (thuộc) nhận nuôi"
+    },
+    {
+      "id": "1797002062111gfg57rylw0422",
+      "front": "reunion",
+      "back": "(n) cuộc đoàn tụ"
+    },
+    {
+      "id": "1797002062111dnweetmk6vf23",
+      "front": "reunite",
+      "back": "(v) đoàn tụ"
+    },
+    {
+      "id": "1797002062111a9bucsjryw724",
+      "front": "bride",
+      "back": "(n) cô dâu"
+    },
+    {
+      "id": "1797002062111yu1mu2l9kch25",
+      "front": "groom",
+      "back": "(n) chú rể"
+    },
+    {
+      "id": "1797002062111dws0ysg8sv426",
+      "front": "bridesmaid",
+      "back": "(n) phù dâu"
+    },
+    {
+      "id": "179700206211147ujek49s2x27",
+      "front": "best man",
+      "back": "(n) phù rể"
+    },
+    {
+      "id": "1797002062111428kzh723vf28",
+      "front": "bachelor",
+      "back": "(n) đàn ông độc thân"
+    },
+    {
+      "id": "1797002062111rrrqo4n41t29",
+      "front": "bachelorette",
+      "back": "(n) phụ nữ độc thân"
+    },
+    {
+      "id": "17970020621111epq5d06j5h30",
+      "front": "marriage",
+      "back": "(n) hôn nhân"
+    },
+    {
+      "id": "1797002062111wbodwfdskzb31",
+      "front": "marriage ceremony",
+      "back": "(n) lễ cưới"
+    },
+    {
+      "id": "1797002062111thev9yc0js32",
+      "front": "marriage license",
+      "back": "(n) giấy đăng ký kết hôn"
+    },
+    {
+      "id": "1797002062111itlajfg8yo833",
+      "front": "wedding",
+      "back": "(n) đám cưới"
+    },
+    {
+      "id": "1797002062111t4x0dbev6k834",
+      "front": "married",
+      "back": "(adj) đã kết hôn"
+    },
+    {
+      "id": "1797002062111qrzhfp6et135",
+      "front": "single",
+      "back": "(adj) độc thân"
+    },
+    {
+      "id": "1797002062111qqjxehobfc36",
+      "front": "divorced",
+      "back": "(adj) đã ly hôn"
+    },
+    {
+      "id": "1797002062111qso1ha1wja37",
+      "front": "pregnant",
+      "back": "(adj) mang thai"
+    },
+    {
+      "id": "1797002062111y68q48ry4n38",
+      "front": "break up",
+      "back": "(v) tan vỡ, chia tay"
+    },
+    {
+      "id": "17970020621117ikx1knwxul39",
+      "front": "separate",
+      "back": "(v) chia cách, tách ra"
+    },
+    {
+      "id": "1797002062111fzp91bkb9ke40",
+      "front": "separated",
+      "back": "(adj) bị chia cách"
+    },
+    {
+      "id": "1797002062111m6it17h96sq41",
+      "front": "maiden name",
+      "back": "(n) tên thời con gái"
+    },
+    {
+      "id": "1797002062111mpr0a9t6ngc42",
+      "front": "quarrel",
+      "back": "(n/v) cuộc cãi vã; cãi nhau"
+    },
+    {
+      "id": "1797002062111z7v2liaxma43",
+      "front": "in favour of",
+      "back": "(prep) ủng hộ"
+    },
+    {
+      "id": "1797002062111moj3cx4gim44",
+      "front": "opinionated",
+      "back": "(adj) cố chấp ý kiến"
+    },
+    {
+      "id": "17970020621119zp3b1sju9k45",
+      "front": "old-fashioned",
+      "back": "(adj) cổ hủ, lỗi thời"
+    },
+    {
+      "id": "1797002062111l7ancar602o46",
+      "front": "native speaker",
+      "back": "(n) người bản xứ"
+    },
+    {
+      "id": "1797002062111qh9224nea1j47",
+      "front": "native language",
+      "back": "(n) tiếng mẹ đẻ"
+    },
+    {
+      "id": "17970020621116lp5a4gs0q348",
+      "front": "surviving",
+      "back": "(adj) còn sống sót"
+    },
+    {
+      "id": "1797002062111r2ew02psix49",
+      "front": "former",
+      "back": "(adj) trước đây, cựu"
+    },
+    {
+      "id": "1797002062111gxpuwj001350",
+      "front": "hospitality",
+      "back": "(n) lòng hiếu khách"
+    },
+    {
+      "id": "1797002062111c75az1k4yu51",
+      "front": "tight",
+      "back": "(adj) chật"
+    },
+    {
+      "id": "1797002062111mgvkq3r2z852",
+      "front": "baggy",
+      "back": "(adj) rộng thùng thình"
+    },
+    {
+      "id": "1797002062111hlutktnkjxv53",
+      "front": "loose",
+      "back": "(adj) rộng, lỏng"
+    },
+    {
+      "id": "17970020621110u9p6h7u9wra54",
+      "front": "plain",
+      "back": "(adj) trơn, đơn giản"
+    },
+    {
+      "id": "17970020621116ce3rjmkprl55",
+      "front": "shiny",
+      "back": "(adj) bóng, sáng"
+    },
+    {
+      "id": "1797002062111ty80xi8ea3f56",
+      "front": "faded",
+      "back": "(adj) phai màu"
+    },
+    {
+      "id": "1797002062111v9tycltqiyo57",
+      "front": "trendy",
+      "back": "(adj) hợp mốt"
+    },
+    {
+      "id": "1797002062111h6vkzv5waba58",
+      "front": "fashionable",
+      "back": "(adj) hợp thời trang"
+    },
+    {
+      "id": "17970020621112fopjnga6ba59",
+      "front": "fashion",
+      "back": "(n) thời trang"
+    },
+    {
+      "id": "1797002062111rg8imwycyxj60",
+      "front": "fashionista",
+      "back": "(n) người sành thời trang"
+    },
+    {
+      "id": "1797002062111c3141vcisb461",
+      "front": "fashion icon",
+      "back": "(n) biểu tượng thời trang"
+    },
+    {
+      "id": "17970020621110yf5tzj8u93q62",
+      "front": "casual",
+      "back": "(adj) thường ngày, thoải mái"
+    },
+    {
+      "id": "1797002062111h8vyk66voyn63",
+      "front": "formal",
+      "back": "(adj) trang trọng"
+    },
+    {
+      "id": "1797002062111uqulfmq2pxk64",
+      "front": "tough",
+      "back": "(adj) bền chắc; khó khăn"
+    },
+    {
+      "id": "179700206211154jx4l8vzxc65",
+      "front": "denims",
+      "back": "(n) quần jeans"
+    },
+    {
+      "id": "17970020621115ll56ki2vkh66",
+      "front": "jeans",
+      "back": "(n) quần bò"
+    },
+    {
+      "id": "17970020621112fbrvd54s7467",
+      "front": "silk",
+      "back": "(n) lụa"
+    },
+    {
+      "id": "1797002062111yp3amhbdt968",
+      "front": "leather",
+      "back": "(n) da thuộc"
+    },
+    {
+      "id": "1797002062111q9mugjx95c69",
+      "front": "cotton",
+      "back": "(n) vải bông"
+    },
+    {
+      "id": "1797002062111se4swa4e67870",
+      "front": "wool",
+      "back": "(n) len"
+    },
+    {
+      "id": "17970020621112775jrpard5i71",
+      "front": "plastic",
+      "back": "(n) nhựa"
+    },
+    {
+      "id": "1797002062111bg6rjb96qzo72",
+      "front": "boots",
+      "back": "(n) bốt"
+    },
+    {
+      "id": "1797002062111z01j8gjivfe73",
+      "front": "coat",
+      "back": "(n) áo khoác dài"
+    },
+    {
+      "id": "1797002062111u0sfzv9235c74",
+      "front": "jacket",
+      "back": "(n) áo khoác ngắn"
+    },
+    {
+      "id": "1797002062111wcsdcqxxl875",
+      "front": "gloves",
+      "back": "(n) găng tay"
+    },
+    {
+      "id": "1797002062111xx7yxwusae76",
+      "front": "jumper",
+      "back": "(n) áo len chui đầu"
+    },
+    {
+      "id": "1797002062111aku6o5cltyj77",
+      "front": "scarf",
+      "back": "(n) khăn quàng"
+    },
+    {
+      "id": "17970020621115hj0edgh7li78",
+      "front": "trainers",
+      "back": "(n) giày thể thao"
+    },
+    {
+      "id": "1797002062111ob9o38mfr2a79",
+      "front": "sneakers",
+      "back": "(n) giày thể thao"
+    },
+    {
+      "id": "1797002062111q6o6nevy4280",
+      "front": "earrings",
+      "back": "(n) khuyên tai"
+    },
+    {
+      "id": "179700206211199o8cf4cua681",
+      "front": "socks",
+      "back": "(n) tất"
+    },
+    {
+      "id": "1797002062111xz4wixnzaje82",
+      "front": "shorts",
+      "back": "(n) quần short"
+    },
+    {
+      "id": "1797002062111ryiwmou77n83",
+      "front": "skirt",
+      "back": "(n) váy"
+    },
+    {
+      "id": "17970020621115rndznxmi9u84",
+      "front": "dress",
+      "back": "(n/v) váy liền; mặc đồ"
+    },
+    {
+      "id": "1797002062111bvboqwnzom585",
+      "front": "shirt",
+      "back": "(n) áo sơ mi"
+    },
+    {
+      "id": "1797002062111q7ql1ce0nc86",
+      "front": "trousers",
+      "back": "(n) quần dài"
+    },
+    {
+      "id": "1797002062111ddcwa6nnj0p87",
+      "front": "tie",
+      "back": "(n/v) cà vạt; buộc"
+    },
+    {
+      "id": "1797002062111esd120taftr88",
+      "front": "suit",
+      "back": "(n) bộ com-lê"
+    },
+    {
+      "id": "1797002062111dmxjfur9m689",
+      "front": "uniform",
+      "back": "(n) đồng phục"
+    },
+    {
+      "id": "1797002062111j3aktfropkb90",
+      "front": "helmet",
+      "back": "(n) mũ bảo hiểm"
+    },
+    {
+      "id": "179700206211125f66yskvr291",
+      "front": "briefcase",
+      "back": "(n) cặp tài liệu"
+    },
+    {
+      "id": "1797002062111miw8hjo77292",
+      "front": "wear",
+      "back": "(v) mặc, đeo"
+    },
+    {
+      "id": "17970020621116ysdtjyhs1g93",
+      "front": "put on",
+      "back": "(v) mặc vào"
+    },
+    {
+      "id": "1797002062111rtoctz45gzn94",
+      "front": "take off",
+      "back": "(v) cởi ra"
+    },
+    {
+      "id": "1797002062111vsaah8w2v995",
+      "front": "get dressed",
+      "back": "(v) tự mặc quần áo"
+    },
+    {
+      "id": "1797002062111dfze6g4gaj96",
+      "front": "try on",
+      "back": "(v) thử (quần áo)"
+    },
+    {
+      "id": "1797002062111rqxn6kalyhb97",
+      "front": "fit",
+      "back": "(v) vừa vặn"
+    },
+    {
+      "id": "17970020621117yehxcezuq398",
+      "front": "suit (someone)",
+      "back": "(v) hợp với ai"
+    },
+    {
+      "id": "1797002062111it8bhoi2g999",
+      "front": "match",
+      "back": "(v) hợp, đồng bộ"
+    },
+    {
+      "id": "1797002062111yw8gryz8gmm100",
+      "front": "dressing room",
+      "back": "(n) phòng thử đồ"
+    },
+    {
+      "id": "1797002062111r7i4cv661x101",
+      "front": "changing room",
+      "back": "(n) phòng thay đồ"
+    },
+    {
+      "id": "17970020621118rtpsmops2f102",
+      "front": "price tag",
+      "back": "(n) nhãn giá"
+    },
+    {
+      "id": "1797002062111j2gticqnojg103",
+      "front": "store owner",
+      "back": "(n) chủ cửa hàng"
+    },
+    {
+      "id": "1797002062111hz77ufd4cr104",
+      "front": "shop assistant",
+      "back": "(n) nhân viên bán hàng"
+    },
+    {
+      "id": "1797002062111vcfh3fie5w106",
+      "front": "salesperson",
+      "back": "(n) người bán hàng"
+    },
+    {
+      "id": "1797002062111suu8azcps8m107",
+      "front": "department store",
+      "back": "(n) cửa hàng bách hóa"
+    },
+    {
+      "id": "17970020621114b8xt77jlis108",
+      "front": "shopping centre",
+      "back": "(n) trung tâm mua sắm"
+    },
+    {
+      "id": "1797002062111aolqslnu9ew109",
+      "front": "market",
+      "back": "(n) chợ"
+    },
+    {
+      "id": "1797002062111t1py79a4y6o110",
+      "front": "on sale",
+      "back": "(adj) đang giảm giá"
+    },
+    {
+      "id": "1797002062111gz86w01tclu111",
+      "front": "discount",
+      "back": "(n) giảm giá"
+    },
+    {
+      "id": "1797002062111hwb6frmrrmv112",
+      "front": "size",
+      "back": "(n) cỡ, kích cỡ"
+    },
+    {
+      "id": "1797002062111tdwnka6x96113",
+      "front": "cash",
+      "back": "(n) tiền mặt"
+    },
+    {
+      "id": "17970020621115xc3vcwvgav114",
+      "front": "cash machine",
+      "back": "(n) máy rút tiền (ATM)"
+    },
+    {
+      "id": "17970020621119pg41zaj364115",
+      "front": "ATM",
+      "back": "(n) máy rút tiền"
+    },
+    {
+      "id": "17970020621110e68u3u58cmv116",
+      "front": "withdraw",
+      "back": "(v) rút tiền"
+    },
+    {
+      "id": "1797002062111j6txjv1f9u117",
+      "front": "deposit",
+      "back": "(v/n) gửi tiền; tiền gửi"
+    },
+    {
+      "id": "1797002062111v2nhlnig5ja118",
+      "front": "pay by card",
+      "back": "(v) trả bằng thẻ"
+    },
+    {
+      "id": "17970020621111qqustnl721i119",
+      "front": "pay by cash",
+      "back": "(v) trả bằng tiền mặt"
+    },
+    {
+      "id": "1797002062111cywqog5qsr120",
+      "front": "credit card",
+      "back": "(n) thẻ tín dụng"
+    },
+    {
+      "id": "1797002062111lnhe5s7nnef121",
+      "front": "security code",
+      "back": "(n) mã bảo mật"
+    },
+    {
+      "id": "1797002062111ki985i7nw5122",
+      "front": "change money",
+      "back": "(v) đổi tiền"
+    },
+    {
+      "id": "17970020621118v2puabpqrb123",
+      "front": "spend",
+      "back": "(v) tiêu, dùng (tiền, thời gian)"
+    },
+    {
+      "id": "1797002062111ksefvnon82124",
+      "front": "save",
+      "back": "(v) tiết kiệm; cứu"
+    },
+    {
+      "id": "1797002062111ex5px5ex2jj125",
+      "front": "waste",
+      "back": "(v/n) lãng phí"
+    },
+    {
+      "id": "17970020621115ndxp3tejbf126",
+      "front": "cheap",
+      "back": "(adj) rẻ"
+    },
+    {
+      "id": "1797002062111f0jojotjhq7127",
+      "front": "expensive",
+      "back": "(adj) đắt"
+    },
+    {
+      "id": "17970020621119qdd8dsghsn128",
+      "front": "costly",
+      "back": "(adj) tốn kém"
+    },
+    {
+      "id": "1797002062111ogh8hurv3i129",
+      "front": "extravagant",
+      "back": "(adj) xa hoa, tốn kém"
+    },
+    {
+      "id": "1797002062111uc1wfqofy4130",
+      "front": "unlimited",
+      "back": "(adj) không giới hạn"
+    },
+    {
+      "id": "1797002062111jeay34db70s131",
+      "front": "entrance",
+      "back": "(n) lối vào"
+    },
+    {
+      "id": "1797002062111gpji4xispei132",
+      "front": "exit",
+      "back": "(n) lối ra"
+    },
+    {
+      "id": "17970020621112urga2t0tui133",
+      "front": "stairs",
+      "back": "(n) cầu thang"
+    },
+    {
+      "id": "1797002062111bmshgrujfyl134",
+      "front": "escalator",
+      "back": "(n) thang cuốn"
+    },
+    {
+      "id": "1797002062111l71s5bgik6135",
+      "front": "lift",
+      "back": "(n) thang máy; sự cho đi nhờ"
+    },
+    {
+      "id": "1797002062111nqhikqiefp9136",
+      "front": "receipt",
+      "back": "(n) hóa đơn"
+    },
+    {
+      "id": "179700206211166t4vt7biaf137",
+      "front": "mammal",
+      "back": "(n) động vật có vú"
+    },
+    {
+      "id": "17970020621119ocfzwe0v9138",
+      "front": "reptile",
+      "back": "(n) bò sát"
+    },
+    {
+      "id": "17970020621112zdorf4kfzn139",
+      "front": "amphibian",
+      "back": "(n) lưỡng cư"
+    },
+    {
+      "id": "1797002062111lrkht1o3b1e140",
+      "front": "bird",
+      "back": "(n) chim"
+    },
+    {
+      "id": "1797002062111iyyi5mlvke141",
+      "front": "insect",
+      "back": "(n) côn trùng"
+    },
+    {
+      "id": "17970020621113jjc8gfihhq142",
+      "front": "fish",
+      "back": "(n) cá"
+    },
+    {
+      "id": "179700206211189g5um8fs17143",
+      "front": "warm-blooded",
+      "back": "(adj) máu nóng"
+    },
+    {
+      "id": "179700206211136e120eqxba144",
+      "front": "tiger",
+      "back": "(n) hổ"
+    },
+    {
+      "id": "17970020621115vqmclus8ov145",
+      "front": "lion",
+      "back": "(n) sư tử"
+    },
+    {
+      "id": "1797002062111coy4pf67fkh146",
+      "front": "mouse",
+      "back": "(n) chuột"
+    },
+    {
+      "id": "1797002062111elp9xckjxho147",
+      "front": "fox",
+      "back": "(n) cáo"
+    },
+    {
+      "id": "17970020621110a6kpxxoy7qj148",
+      "front": "jackal",
+      "back": "(n) chó rừng"
+    },
+    {
+      "id": "17970020621116opke9rvfdt149",
+      "front": "buffalo",
+      "back": "(n) trâu rừng"
+    },
+    {
+      "id": "1797002062111dd9rzazdjxe150",
+      "front": "iguana",
+      "back": "(n) kỳ nhông"
+    },
+    {
+      "id": "1797002062111grcpy400ifj151",
+      "front": "tortoise",
+      "back": "(n) rùa cạn"
+    },
+    {
+      "id": "1797002062111kad1y3swron152",
+      "front": "elephant",
+      "back": "(n) voi"
+    },
+    {
+      "id": "1797002062111o8jpqcmxhup153",
+      "front": "monkey",
+      "back": "(n) khỉ"
+    },
+    {
+      "id": "179700206211176vfz4jfeyp154",
+      "front": "eagle",
+      "back": "(n) đại bàng"
+    },
+    {
+      "id": "1797002062111b4vljhbb8no155",
+      "front": "parrot",
+      "back": "(n) vẹt"
+    },
+    {
+      "id": "1797002062111zj02b7u1fwo156",
+      "front": "penguin",
+      "back": "(n) chim cánh cụt"
+    },
+    {
+      "id": "1797002062111vx51h515zo157",
+      "front": "beast",
+      "back": "(n) mãnh thú"
+    },
+    {
+      "id": "17970020621114pwuh7i1s4a158",
+      "front": "paw",
+      "back": "(n) bàn chân thú"
+    },
+    {
+      "id": "17970020621111b9a9pz942w159",
+      "front": "tail",
+      "back": "(n) đuôi"
+    },
+    {
+      "id": "17970020621117sqzpg1doel160",
+      "front": "trap",
+      "back": "(n) cái bẫy"
+    },
+    {
+      "id": "17970020621115upturiwb6i161",
+      "front": "hunter",
+      "back": "(n) thợ săn"
+    },
+    {
+      "id": "1797002062111uvqdbw6fjyd162",
+      "front": "rope",
+      "back": "(n) dây thừng"
+    },
+    {
+      "id": "1797002062111x0sirv316e163",
+      "front": "wagon",
+      "back": "(n) xe ngựa"
+    },
+    {
+      "id": "1797002062111gi630st230l164",
+      "front": "jungle",
+      "back": "(n) rừng rậm"
+    },
+    {
+      "id": "1797002062111vg10zvu6k9p165",
+      "front": "forest",
+      "back": "(n) rừng"
+    },
+    {
+      "id": "17970020621114dmnewputwi166",
+      "front": "rainforest",
+      "back": "(n) rừng mưa nhiệt đới"
+    },
+    {
+      "id": "1797002062111uxvhl9rbxef167",
+      "front": "wood",
+      "back": "(n) khu rừng nhỏ; gỗ"
+    },
+    {
+      "id": "179700206211104fiudbgzedn168",
+      "front": "desert",
+      "back": "(n) sa mạc"
+    },
+    {
+      "id": "17970020621113dwq70foj0a169",
+      "front": "mountain",
+      "back": "(n) núi"
+    },
+    {
+      "id": "17970020621112k3ikt01c0j170",
+      "front": "hill",
+      "back": "(n) đồi"
+    },
+    {
+      "id": "1797002062111z5gorpc0e9171",
+      "front": "volcano",
+      "back": "(n) núi lửa"
+    },
+    {
+      "id": "1797002062111668ns5qx0or172",
+      "front": "island",
+      "back": "(n) đảo"
+    },
+    {
+      "id": "1797002062111l6wqg7kr5e174",
+      "front": "river",
+      "back": "(n) sông"
+    },
+    {
+      "id": "1797002062111vymymb247ne175",
+      "front": "waterfall",
+      "back": "(n) thác nước"
+    },
+    {
+      "id": "1797002062111vki3utu3u6176",
+      "front": "beach",
+      "back": "(n) bãi biển"
+    },
+    {
+      "id": "1797002062111httjhahselm177",
+      "front": "coast",
+      "back": "(n) bờ biển"
+    },
+    {
+      "id": "1797002062111n8mqeb6npjf178",
+      "front": "field",
+      "back": "(n) cánh đồng"
+    },
+    {
+      "id": "1797002062111bswfgslf1d179",
+      "front": "farm",
+      "back": "(n) nông trại"
+    },
+    {
+      "id": "17970020621117jqrvk2ev8d180",
+      "front": "branch",
+      "back": "(n) cành cây"
+    },
+    {
+      "id": "17970020621110gk11c6wyxes181",
+      "front": "shade",
+      "back": "(n) bóng râm"
+    },
+    {
+      "id": "1797002062111lafzju0jn5r182",
+      "front": "sunlight",
+      "back": "(n) ánh nắng"
+    },
+    {
+      "id": "1797002062111l368woy0teq183",
+      "front": "storm",
+      "back": "(n) cơn bão"
+    },
+    {
+      "id": "1797002062111x66sfyya55d184",
+      "front": "cloudless",
+      "back": "(adj) không mây"
+    },
+    {
+      "id": "1797002062111ctf0niy9nc7185",
+      "front": "cloudy",
+      "back": "(adj) nhiều mây"
+    },
+    {
+      "id": "17970020621118259ittg7lf186",
+      "front": "sunny",
+      "back": "(adj) nắng"
+    },
+    {
+      "id": "1797002062111tazzpu202nr187",
+      "front": "rainy",
+      "back": "(adj) mưa"
+    },
+    {
+      "id": "1797002062111ofzjm7ejhmr188",
+      "front": "weather",
+      "back": "(n) thời tiết"
+    },
+    {
+      "id": "1797002062111uffh9kppnpj189",
+      "front": "temperature",
+      "back": "(n) nhiệt độ"
+    },
+    {
+      "id": "1797002062111rytstpultzr190",
+      "front": "aeroplane",
+      "back": "(n) máy bay"
+    },
+    {
+      "id": "17970020621115r6efrk4jjo191",
+      "front": "coach",
+      "back": "(n) xe khách"
+    },
+    {
+      "id": "1797002062111x8pfnt1vty192",
+      "front": "ferry",
+      "back": "(n) phà"
+    },
+    {
+      "id": "1797002062111r9igpn6xvh193",
+      "front": "helicopter",
+      "back": "(n) trực thăng"
+    },
+    {
+      "id": "179700206211143o57xxsv26195",
+      "front": "scooter",
+      "back": "(n) xe tay ga"
+    },
+    {
+      "id": "17970020621119b5uh0ya21n196",
+      "front": "ship",
+      "back": "(n) tàu thủy"
+    },
+    {
+      "id": "1797002062111td5n4myd378197",
+      "front": "tram",
+      "back": "(n) xe điện"
+    },
+    {
+      "id": "17970020621115huzcttmeh3198",
+      "front": "train",
+      "back": "(n) tàu hỏa"
+    },
+    {
+      "id": "1797002062111lht8tgd47199",
+      "front": "metro",
+      "back": "(n) tàu điện ngầm"
+    },
+    {
+      "id": "17970020621114ol0a9juvdn200",
+      "front": "bridge",
+      "back": "(n) cầu"
+    },
+    {
+      "id": "1797002062111yizrzvqcrw9201",
+      "front": "truck",
+      "back": "(n) xe tải"
+    },
+    {
+      "id": "1797002062111iq2r9oc68g202",
+      "front": "drive",
+      "back": "(v) lái (ô tô)"
+    },
+    {
+      "id": "1797002062111y4898vvtqcb203",
+      "front": "ride",
+      "back": "(v) cưỡi, đi (xe đạp, xe máy, ngựa)"
+    },
+    {
+      "id": "1797002062111kkoq3zwg2ok204",
+      "front": "fly",
+      "back": "(v) bay"
+    },
+    {
+      "id": "17970020621111qbg4t0bpm9205",
+      "front": "sail",
+      "back": "(v) đi thuyền"
+    },
+    {
+      "id": "1797002062111jyg7av1hvfj206",
+      "front": "catch (a bus)",
+      "back": "(v) bắt (xe buýt)"
+    },
+    {
+      "id": "1797002062111now9xhs2mk207",
+      "front": "miss (a bus)",
+      "back": "(v) lỡ (xe buýt)"
+    },
+    {
+      "id": "1797002062111hhbx8dv35jv208",
+      "front": "get on",
+      "back": "(v) lên (xe)"
+    },
+    {
+      "id": "1797002062111lhjby9b0fh209",
+      "front": "get off",
+      "back": "(v) xuống (xe)"
+    },
+    {
+      "id": "1797002062111r1gwauqbgn210",
+      "front": "crowded",
+      "back": "(adj) đông đúc"
+    },
+    {
+      "id": "1797002062111eiyegrzb0ps211",
+      "front": "empty",
+      "back": "(adj) vắng, trống"
+    },
+    {
+      "id": "1797002062111e6cssyv147q212",
+      "front": "safe",
+      "back": "(adj) an toàn"
+    },
+    {
+      "id": "1797002062111clstrp6brgf213",
+      "front": "dangerous",
+      "back": "(adj) nguy hiểm"
+    },
+    {
+      "id": "1797002062111xxehr1w98qc214",
+      "front": "comfortable",
+      "back": "(adj) thoải mái"
+    },
+    {
+      "id": "1797002062111sd1yhiov3ks215",
+      "front": "uncomfortable",
+      "back": "(adj) không thoải mái"
+    },
+    {
+      "id": "1797002062111khulvczy1r216",
+      "front": "fast",
+      "back": "(adj/adv) nhanh"
+    },
+    {
+      "id": "1797002062111vtw2jtn4pe9217",
+      "front": "slow",
+      "back": "(adj) chậm"
+    },
+    {
+      "id": "1797002062111n3wtt0sucp218",
+      "front": "convenient",
+      "back": "(adj) tiện lợi"
+    },
+    {
+      "id": "1797002062111mmk07x03qnd219",
+      "front": "journey",
+      "back": "(n) chuyến đi"
+    },
+    {
+      "id": "1797002062111udthy3f0jh9220",
+      "front": "trip",
+      "back": "(n) chuyến đi ngắn"
+    },
+    {
+      "id": "17970020621115tfvvilr2a8221",
+      "front": "holiday",
+      "back": "(n) kỳ nghỉ"
+    },
+    {
+      "id": "1797002062111pw9ks4ztfb222",
+      "front": "camping holiday",
+      "back": "(n) kỳ nghỉ cắm trại"
+    },
+    {
+      "id": "1797002062111ck331nae0ru223",
+      "front": "campsite",
+      "back": "(n) khu cắm trại"
+    },
+    {
+      "id": "17970020621112ga96px1dxn224",
+      "front": "hostel",
+      "back": "(n) nhà trọ cho khách du lịch"
+    },
+    {
+      "id": "1797002062111r4ymthzdgkj226",
+      "front": "book a hotel",
+      "back": "(v) đặt khách sạn"
+    },
+    {
+      "id": "17970020621118re3y8ricje227",
+      "front": "check in",
+      "back": "(v) nhận phòng"
+    },
+    {
+      "id": "179700206211150e576rtebr228",
+      "front": "included",
+      "back": "(adj) đã bao gồm"
+    },
+    {
+      "id": "1797002062111blke7qqjyms229",
+      "front": "go sightseeing",
+      "back": "(v) đi tham quan"
+    },
+    {
+      "id": "1797002062111mlkgtc258eb230",
+      "front": "sightseeing",
+      "back": "(n) việc tham quan"
+    },
+    {
+      "id": "1797002062111byqa9lh1yk231",
+      "front": "pack",
+      "back": "(v) đóng gói hành lý"
+    },
+    {
+      "id": "1797002062111ok3lajrm4li232",
+      "front": "unpack",
+      "back": "(v) dỡ hành lý"
+    },
+    {
+      "id": "1797002062111fxicwa801lj233",
+      "front": "luggage",
+      "back": "(n) hành lý"
+    },
+    {
+      "id": "1797002062111nscw907nssc234",
+      "front": "plan a holiday",
+      "back": "(v) lên kế hoạch kỳ nghỉ"
+    },
+    {
+      "id": "17970020621116rzf4mlk555235",
+      "front": "tourist",
+      "back": "(n) khách du lịch"
+    },
+    {
+      "id": "1797002062111ysw654dum1236",
+      "front": "passport",
+      "back": "(n) hộ chiếu"
+    },
+    {
+      "id": "17970020621117e9qatpjf0d237",
+      "front": "ticket",
+      "back": "(n) vé"
+    },
+    {
+      "id": "1797002062111zunog46k8zm238",
+      "front": "license",
+      "back": "(n) giấy phép"
+    },
+    {
+      "id": "1797002062111cyt1bi1buaw239",
+      "front": "driver's license",
+      "back": "(n) bằng lái xe"
+    },
+    {
+      "id": "1797002062111kwrcd0jncz240",
+      "front": "license fee",
+      "back": "(n) lệ phí giấy phép"
+    },
+    {
+      "id": "1797002062111lg9flqlxt7e241",
+      "front": "license holder",
+      "back": "(n) người giữ giấy phép"
+    },
+    {
+      "id": "1797002062111696o2k6bojc242",
+      "front": "opposite",
+      "back": "(prep/adj) đối diện"
+    },
+    {
+      "id": "1797002062111s3d0p3rzbw243",
+      "front": "across from",
+      "back": "(prep) đối diện với"
+    },
+    {
+      "id": "17970020621111zc43gylcil244",
+      "front": "across",
+      "back": "(prep) ngang qua"
+    },
+    {
+      "id": "17970020621113wr8nkfosv245",
+      "front": "directions",
+      "back": "(n) chỉ dẫn đường đi"
+    },
+    {
+      "id": "17970020621115vb2pvxmuk246",
+      "front": "straight",
+      "back": "(adv) thẳng"
+    },
+    {
+      "id": "1797002062111l0q29qf1le247",
+      "front": "corner",
+      "back": "(n) góc phố"
+    },
+    {
+      "id": "1797002062111mvk5yt17aok248",
+      "front": "subway",
+      "back": "(n) tàu điện ngầm; đường hầm"
+    },
+    {
+      "id": "1797002062111siixkshc7de249",
+      "front": "stove",
+      "back": "(n) bếp"
+    },
+    {
+      "id": "1797002062111wb38i0dy7kp250",
+      "front": "fridge",
+      "back": "(n) tủ lạnh"
+    },
+    {
+      "id": "1797002062111h5196qa4c3n251",
+      "front": "windscreen",
+      "back": "(n) kính chắn gió"
+    },
+    {
+      "id": "1797002062111fl5yg7k34cr252",
+      "front": "window",
+      "back": "(n) cửa sổ"
+    },
+    {
+      "id": "17970020621117sh16k13to253",
+      "front": "door",
+      "back": "(n) cửa ra vào"
+    },
+    {
+      "id": "1797002062111y8g1z7k4e0f254",
+      "front": "classroom",
+      "back": "(n) lớp học"
+    },
+    {
+      "id": "1797002062111p3nqrwbwa3g255",
+      "front": "library",
+      "back": "(n) thư viện"
+    },
+    {
+      "id": "1797002062111w65rxhr7z4256",
+      "front": "state school",
+      "back": "(n) trường công"
+    },
+    {
+      "id": "17970020621113qbfigqq5ek257",
+      "front": "flat",
+      "back": "(n) căn hộ"
+    },
+    {
+      "id": "17970020621111km4quhbsijj258",
+      "front": "kitchen",
+      "back": "(n) nhà bếp"
+    },
+    {
+      "id": "17970020621112z91jj2ji1h259",
+      "front": "dining room",
+      "back": "(n) phòng ăn"
+    },
+    {
+      "id": "1797002062111zmt6xrlnjed260",
+      "front": "furniture",
+      "back": "(n) đồ đạc"
+    },
+    {
+      "id": "17970020621114tso9i9yym2261",
+      "front": "homework",
+      "back": "(n) bài tập về nhà"
+    },
+    {
+      "id": "17970020621112541fwar336262",
+      "front": "advice",
+      "back": "(n) lời khuyên"
+    },
+    {
+      "id": "17970020621112kp1tzboj6v263",
+      "front": "information",
+      "back": "(n) thông tin"
+    },
+    {
+      "id": "1797002062111mwmssw7izwo264",
+      "front": "news",
+      "back": "(n) tin tức"
+    },
+    {
+      "id": "17970020621114es47t2er2b265",
+      "front": "meal",
+      "back": "(n) bữa ăn"
+    },
+    {
+      "id": "1797002062111f82j7mpyzy266",
+      "front": "breakfast",
+      "back": "(n) bữa sáng"
+    },
+    {
+      "id": "1797002062111uiqxcsmfqgd267",
+      "front": "vegetables",
+      "back": "(n) rau củ"
+    },
+    {
+      "id": "1797002062111bilcyiun0w268",
+      "front": "sweets",
+      "back": "(n) kẹo"
+    },
+    {
+      "id": "1797002062111jtfujwd28y269",
+      "front": "sugar",
+      "back": "(n) đường"
+    },
+    {
+      "id": "1797002062111lfbr8r0o9sk270",
+      "front": "milk",
+      "back": "(n) sữa"
+    },
+    {
+      "id": "1797002062111mdm1rcww3mr271",
+      "front": "juice",
+      "back": "(n) nước ép"
+    },
+    {
+      "id": "1797002062111woc80p36v2h272",
+      "front": "wallet",
+      "back": "(n) ví"
+    },
+    {
+      "id": "1797002062111625fko3by6w273",
+      "front": "umbrella",
+      "back": "(n) cái ô"
+    },
+    {
+      "id": "1797002062111wv6tnu9vx9274",
+      "front": "battery",
+      "back": "(n) pin"
+    },
+    {
+      "id": "17970020621119bfnh4y8g5j275",
+      "front": "gift",
+      "back": "(n) quà tặng"
+    },
+    {
+      "id": "17970020621110zzwugbdxe2o276",
+      "front": "present",
+      "back": "(n) món quà"
+    },
+    {
+      "id": "1797002062111uduts9l9n6277",
+      "front": "birthday",
+      "back": "(n) sinh nhật"
+    },
+    {
+      "id": "1797002062111xhdsezsvio278",
+      "front": "party",
+      "back": "(n) bữa tiệc"
+    },
+    {
+      "id": "1797002062111wk1zvs5y43b279",
+      "front": "disco",
+      "back": "(n) buổi nhảy disco"
+    },
+    {
+      "id": "1797002062111cwul5ppy3yb280",
+      "front": "promise",
+      "back": "(v) hứa"
+    },
+    {
+      "id": "1797002062111qk7g2r9zymj281",
+      "front": "complain",
+      "back": "(v) than phiền"
+    },
+    {
+      "id": "1797002062111r6q0kyqenob282",
+      "front": "reply",
+      "back": "(v/n) trả lời"
+    },
+    {
+      "id": "1797002062111prdam7jflva283",
+      "front": "suggest",
+      "back": "(v) gợi ý, đề xuất"
+    },
+    {
+      "id": "1797002062111rq4410ke73284",
+      "front": "advise",
+      "back": "(v) khuyên"
+    },
+    {
+      "id": "17970020621118ylz3c5ocm4285",
+      "front": "recommend",
+      "back": "(v) khuyên, giới thiệu"
+    },
+    {
+      "id": "1797002062111p4f8i4vlkao286",
+      "front": "beg",
+      "back": "(v) van xin"
+    },
+    {
+      "id": "1797002062111c179euuscht287",
+      "front": "explain",
+      "back": "(v) giải thích"
+    },
+    {
+      "id": "1797002062111683lffwmxff288",
+      "front": "discuss",
+      "back": "(v) thảo luận"
+    },
+    {
+      "id": "1797002062111q1ica7a7all289",
+      "front": "wonder",
+      "back": "(v) tự hỏi"
+    },
+    {
+      "id": "1797002062111rm5jrukw0c290",
+      "front": "boast",
+      "back": "(v) khoe khoang"
+    },
+    {
+      "id": "1797002062111jfvlhgh63e291",
+      "front": "shout",
+      "back": "(v) hét"
+    },
+    {
+      "id": "1797002062111pn4kb9xtwv292",
+      "front": "cry",
+      "back": "(v) khóc; kêu"
+    },
+    {
+      "id": "1797002062111c887zumppjj293",
+      "front": "thank",
+      "back": "(v) cảm ơn"
+    },
+    {
+      "id": "1797002062111avxsrvbv5qu294",
+      "front": "forgive",
+      "back": "(v) tha thứ"
+    },
+    {
+      "id": "1797002062111gze7c4rk8yj295",
+      "front": "accept",
+      "back": "(v) chấp nhận"
+    },
+    {
+      "id": "1797002062111s3yc5ogo5kk296",
+      "front": "refuse",
+      "back": "(v) từ chối"
+    },
+    {
+      "id": "1797002062111j38owd96cmc297",
+      "front": "invite",
+      "back": "(v) mời"
+    },
+    {
+      "id": "1797002062111123mp6rp0sa298",
+      "front": "invitation",
+      "back": "(n) lời mời"
+    },
+    {
+      "id": "1797002062111xyaodzhv9bf299",
+      "front": "insult",
+      "back": "(v) xúc phạm"
+    },
+    {
+      "id": "1797002062111vulyz7oy2a9300",
+      "front": "pounce on",
+      "back": "(v) vồ lấy"
+    },
+    {
+      "id": "1797002062111kczxggbslxa301",
+      "front": "escape",
+      "back": "(v) trốn thoát"
+    },
+    {
+      "id": "1797002062111ycy3kmg67u8302",
+      "front": "set free",
+      "back": "(v) thả tự do"
+    },
+    {
+      "id": "179700206211175ndkefjqa7303",
+      "front": "swallow",
+      "back": "(v) nuốt"
+    },
+    {
+      "id": "1797002062111ov6ayvvhv8304",
+      "front": "chew",
+      "back": "(v) nhai, gặm"
+    },
+    {
+      "id": "179700206211198dbt6vlug5305",
+      "front": "tie",
+      "back": "(v) buộc"
+    },
+    {
+      "id": "1797002062111rhm6y71l5rb306",
+      "front": "lift up",
+      "back": "(v) nhấc lên"
+    },
+    {
+      "id": "17970020621114f93x8j745w307",
+      "front": "let go",
+      "back": "(v) thả ra"
+    },
+    {
+      "id": "1797002062111cwgxukflt6308",
+      "front": "pass by",
+      "back": "(v) đi ngang qua"
+    },
+    {
+      "id": "1797002062111binh7qfwxo309",
+      "front": "happen",
+      "back": "(v) xảy ra"
+    },
+    {
+      "id": "17970020621113iemp42gcoc310",
+      "front": "notice",
+      "back": "(v) nhận ra, để ý"
+    },
+    {
+      "id": "1797002062111b2fw7422sue311",
+      "front": "realize",
+      "back": "(v) nhận ra"
+    },
+    {
+      "id": "1797002062111c9gw1jclbza312",
+      "front": "find out",
+      "back": "(v) phát hiện ra"
+    },
+    {
+      "id": "1797002062111v2ax6h5reqq313",
+      "front": "forget",
+      "back": "(v) quên"
+    },
+    {
+      "id": "1797002062111k9kz8wv7ua314",
+      "front": "remember",
+      "back": "(v) nhớ"
+    },
+    {
+      "id": "1797002062111bw3cf3ynxro315",
+      "front": "behave",
+      "back": "(v) cư xử"
+    },
+    {
+      "id": "1797002062111rftdiw5kmhk316",
+      "front": "prohibit",
+      "back": "(v) cấm"
+    },
+    {
+      "id": "1797002062111lh0gqskonr317",
+      "front": "ban",
+      "back": "(v) cấm"
+    },
+    {
+      "id": "1797002062111v74a8lev9d318",
+      "front": "allow",
+      "back": "(v) cho phép"
+    },
+    {
+      "id": "1797002062111h1x72mwmzwa319",
+      "front": "permit",
+      "back": "(v) cho phép"
+    },
+    {
+      "id": "1797002062111bshsys89oi320",
+      "front": "force",
+      "back": "(v) ép buộc"
+    },
+    {
+      "id": "1797002062111kwtiqq2l8n321",
+      "front": "reflect",
+      "back": "(v) phản chiếu"
+    },
+    {
+      "id": "1797002062111x4gazsvjibl322",
+      "front": "represent",
+      "back": "(v) biểu thị, đại diện"
+    },
+    {
+      "id": "1797002062111ywpmmm498z323",
+      "front": "influence",
+      "back": "(v/n) ảnh hưởng"
+    },
+    {
+      "id": "1797002062111cn1xzrwwjpt324",
+      "front": "invent",
+      "back": "(v) phát minh"
+    },
+    {
+      "id": "17970020621117miszfioufu325",
+      "front": "produce",
+      "back": "(v) sản xuất"
+    },
+    {
+      "id": "17970020621112syvh37hvyf326",
+      "front": "provide",
+      "back": "(v) cung cấp"
+    },
+    {
+      "id": "1797002062111ziy5a670pyg327",
+      "front": "include",
+      "back": "(v) bao gồm"
+    },
+    {
+      "id": "1797002062111cqeriupjbs328",
+      "front": "involve",
+      "back": "(v) liên quan, kéo theo"
+    },
+    {
+      "id": "1797002062111fv8twcdcgep329",
+      "front": "introduce",
+      "back": "(v) giới thiệu"
+    },
+    {
+      "id": "1797002062111oz08m23s07r330",
+      "front": "prove",
+      "back": "(v) chứng minh"
+    },
+    {
+      "id": "1797002062111sdcru60jsr331",
+      "front": "add",
+      "back": "(v) thêm vào"
+    },
+    {
+      "id": "1797002062111im7tu8aauec332",
+      "front": "misunderstand",
+      "back": "(v) hiểu lầm"
+    },
+    {
+      "id": "179700206211199yx9441cq333",
+      "front": "employ",
+      "back": "(v) thuê (nhân viên)"
+    },
+    {
+      "id": "1797002062111xo1zcal3g4i335",
+      "front": "build",
+      "back": "(v) xây dựng"
+    },
+    {
+      "id": "17970020621115xh3mfwh0lx336",
+      "front": "paint",
+      "back": "(v) sơn, vẽ"
+    },
+    {
+      "id": "1797002062111hpin8amhdbt337",
+      "front": "print",
+      "back": "(v) in"
+    },
+    {
+      "id": "1797002062111cywhb2fcruv338",
+      "front": "draw",
+      "back": "(v) vẽ"
+    },
+    {
+      "id": "17970020621114yubh6gi0qy339",
+      "front": "carry",
+      "back": "(v) mang, vác"
+    },
+    {
+      "id": "1797002062111jc75s0ie9bq341",
+      "front": "attend",
+      "back": "(v) tham dự"
+    },
+    {
+      "id": "1797002062111av2p8o27x2t342",
+      "front": "communicate",
+      "back": "(v) giao tiếp"
+    },
+    {
+      "id": "17970020621115jimiwqcvt3343",
+      "front": "experience",
+      "back": "(v/n) trải nghiệm"
+    },
+    {
+      "id": "1797002062111tu140wsbzn344",
+      "front": "organize",
+      "back": "(v) tổ chức"
+    },
+    {
+      "id": "17970020621114ig3sp8pv2b345",
+      "front": "depend on",
+      "back": "(v) phụ thuộc vào"
+    },
+    {
+      "id": "1797002062111mlyw4nrdhpj346",
+      "front": "expect",
+      "back": "(v) mong đợi"
+    },
+    {
+      "id": "1797002062111a5172wa5fh4347",
+      "front": "surf (the Web)",
+      "back": "(v) lướt web"
+    },
+    {
+      "id": "1797002062111gd8vqxc50qv348",
+      "front": "download",
+      "back": "(v) tải xuống"
+    },
+    {
+      "id": "1797002062111nys0hwmwo5l349",
+      "front": "log on",
+      "back": "(v) đăng nhập"
+    },
+    {
+      "id": "1797002062111cvgpjtunejv350",
+      "front": "check emails",
+      "back": "(v) kiểm tra email"
+    },
+    {
+      "id": "1797002062111fx1cbst7duk351",
+      "front": "make a call",
+      "back": "(v) gọi điện"
+    },
+    {
+      "id": "1797002062111qc1w8cj4ag352",
+      "front": "save a document",
+      "back": "(v) lưu tài liệu"
+    },
+    {
+      "id": "1797002062111sy691dnb0yh353",
+      "front": "devastated",
+      "back": "(adj) suy sụp, đau khổ"
+    },
+    {
+      "id": "1797002062111a1q84xo74i7354",
+      "front": "stubborn",
+      "back": "(adj) bướng bỉnh"
+    },
+    {
+      "id": "17970020621115rdd3yw9vv3355",
+      "front": "grateful",
+      "back": "(adj) biết ơn"
+    },
+    {
+      "id": "1797002062111y3obdiq3pnp356",
+      "front": "generous",
+      "back": "(adj) hào phóng"
+    },
+    {
+      "id": "1797002062111q8c9m3bsrap357",
+      "front": "hospitable",
+      "back": "(adj) hiếu khách"
+    },
+    {
+      "id": "1797002062111jem20igmu2b359",
+      "front": "lonely",
+      "back": "(adj) cô đơn"
+    },
+    {
+      "id": "1797002062111pc6k0tyshz360",
+      "front": "homesick",
+      "back": "(adj) nhớ nhà"
+    },
+    {
+      "id": "179700206211102j8zm528m7w361",
+      "front": "embarrassed",
+      "back": "(adj) xấu hổ"
+    },
+    {
+      "id": "1797002062111z9a19bsjnjt362",
+      "front": "hurt",
+      "back": "(adj/v) tổn thương; làm đau"
+    },
+    {
+      "id": "1797002062111l3fw3ipmbzc363",
+      "front": "amused",
+      "back": "(adj) thấy thích thú"
+    },
+    {
+      "id": "17970020621115lrmd6s2utn364",
+      "front": "excited",
+      "back": "(adj) hào hứng"
+    },
+    {
+      "id": "1797002062111kf4txxo50f365",
+      "front": "surprised",
+      "back": "(adj) ngạc nhiên"
+    },
+    {
+      "id": "17970020621113ijseumfixb366",
+      "front": "delighted",
+      "back": "(adj) vui sướng"
+    },
+    {
+      "id": "1797002062111eodllt0iwve367",
+      "front": "disappointed",
+      "back": "(adj) thất vọng"
+    },
+    {
+      "id": "17970020621117ts1ym3rff368",
+      "front": "upset",
+      "back": "(adj) buồn bực"
+    },
+    {
+      "id": "1797002062111054kv9ry4v8p369",
+      "front": "nervous",
+      "back": "(adj) lo lắng"
+    },
+    {
+      "id": "1797002062111ei9xtndz4w370",
+      "front": "tired",
+      "back": "(adj) mệt"
+    },
+    {
+      "id": "17970020621119of45iv7al6371",
+      "front": "sick",
+      "back": "(adj) ốm"
+    },
+    {
+      "id": "1797002062111wylpeaq6zwe372",
+      "front": "bored",
+      "back": "(adj) chán"
+    },
+    {
+      "id": "1797002062111k96vl7p3sq373",
+      "front": "boring",
+      "back": "(adj) nhàm chán"
+    },
+    {
+      "id": "1797002062111zpl9sxp20w374",
+      "front": "interesting",
+      "back": "(adj) thú vị"
+    },
+    {
+      "id": "1797002062111wrypcx0k5n375",
+      "front": "amazing",
+      "back": "(adj) tuyệt vời"
+    },
+    {
+      "id": "17970020621110ib700oyfg8g376",
+      "front": "rude",
+      "back": "(adj) thô lỗ"
+    },
+    {
+      "id": "17970020621117jat2qtcedb377",
+      "front": "polite",
+      "back": "(adj) lịch sự"
+    },
+    {
+      "id": "1797002062111inrhmytk2j378",
+      "front": "friendly",
+      "back": "(adj) thân thiện"
+    },
+    {
+      "id": "1797002062111mzdf3etuusp379",
+      "front": "ambitious",
+      "back": "(adj) tham vọng"
+    },
+    {
+      "id": "1797002062111kerm0hywkp380",
+      "front": "kind",
+      "back": "(adj) tốt bụng"
+    },
+    {
+      "id": "1797002062111eiquiloi9kk381",
+      "front": "patient",
+      "back": "(adj) kiên nhẫn"
+    },
+    {
+      "id": "1797002062111sh0w3st93s382",
+      "front": "careful",
+      "back": "(adj) cẩn thận"
+    },
+    {
+      "id": "1797002062111ephruoaf04o383",
+      "front": "careless",
+      "back": "(adj) bất cẩn"
+    },
+    {
+      "id": "1797002062111me5mr0h9yqe384",
+      "front": "confident",
+      "back": "(adj) tự tin"
+    },
+    {
+      "id": "1797002062111l29yxp0eb2i385",
+      "front": "eager",
+      "back": "(adj) háo hức"
+    },
+    {
+      "id": "1797002062111200t5a730lk386",
+      "front": "healthy",
+      "back": "(adj) khỏe mạnh"
+    },
+    {
+      "id": "1797002062111reyg1j174vp387",
+      "front": "fit",
+      "back": "(adj) cân đối, khỏe"
+    },
+    {
+      "id": "1797002062111v75n3n0uh2h388",
+      "front": "spacious",
+      "back": "(adj) rộng rãi"
+    },
+    {
+      "id": "1797002062111i68bfnbyqre389",
+      "front": "untidy",
+      "back": "(adj) bừa bộn"
+    },
+    {
+      "id": "1797002062111vkwp4e0tyes390",
+      "front": "tidy",
+      "back": "(adj) gọn gàng"
+    },
+    {
+      "id": "1797002062111zmmqps54ofr391",
+      "front": "noisy",
+      "back": "(adj) ồn ào"
+    },
+    {
+      "id": "1797002062111psno5p70m8392",
+      "front": "quiet",
+      "back": "(adj) yên tĩnh"
+    },
+    {
+      "id": "179700206211105dk5dld9mj5393",
+      "front": "strange",
+      "back": "(adj) lạ lẫm"
+    },
+    {
+      "id": "1797002062111pyv6dvurob394",
+      "front": "influential",
+      "back": "(adj) có ảnh hưởng"
+    },
+    {
+      "id": "17970020621118524727tu0j395",
+      "front": "popular",
+      "back": "(adj) phổ biến"
+    },
+    {
+      "id": "1797002062111mpa33v5jawc396",
+      "front": "traditional",
+      "back": "(adj) truyền thống"
+    },
+    {
+      "id": "1797002062111iuu1qxbaghe397",
+      "front": "typical",
+      "back": "(adj) điển hình"
+    },
+    {
+      "id": "1797002062111kaoqw2btrs398",
+      "front": "unusual",
+      "back": "(adj) khác thường"
+    },
+    {
+      "id": "1797002062111nper2063qtg399",
+      "front": "common",
+      "back": "(adj) phổ biến, chung"
+    },
+    {
+      "id": "17970020621117rivj65rlp400",
+      "front": "basic",
+      "back": "(adj) cơ bản"
+    },
+    {
+      "id": "1797002062111jorxgkrx74401",
+      "front": "broken (English)",
+      "back": "(adj) (tiếng Anh) bập bõm"
+    },
+    {
+      "id": "1797002062111hiu1ba0dnq9402",
+      "front": "fluent",
+      "back": "(adj) trôi chảy"
+    },
+    {
+      "id": "1797002062111skt67viwes403",
+      "front": "fluently",
+      "back": "(adv) một cách trôi chảy"
+    },
+    {
+      "id": "1797002062111n6taw6g3o4h404",
+      "front": "endless",
+      "back": "(adj) vô tận"
+    },
+    {
+      "id": "1797002062111px6qqbu9niq405",
+      "front": "advanced",
+      "back": "(adj) tiên tiến"
+    },
+    {
+      "id": "17970020621115ozfe8zjhef406",
+      "front": "interactive",
+      "back": "(adj) tương tác"
+    },
+    {
+      "id": "1797002062111lxmby8x4h3407",
+      "front": "virtual",
+      "back": "(adj) ảo"
+    },
+    {
+      "id": "17970020621115o1z6c535dy408",
+      "front": "digital",
+      "back": "(adj) kỹ thuật số"
+    },
+    {
+      "id": "1797002062111yys9a88fa9b409",
+      "front": "alive",
+      "back": "(adj) còn sống"
+    },
+    {
+      "id": "1797002062111aqrvibn0ste410",
+      "front": "free",
+      "back": "(adj) tự do; miễn phí"
+    },
+    {
+      "id": "1797002062111y7kqvarxd5o411",
+      "front": "wild",
+      "back": "(adj) hoang dã"
+    },
+    {
+      "id": "1797002062111egvtj9weg47412",
+      "front": "huge",
+      "back": "(adj) khổng lồ"
+    },
+    {
+      "id": "1797002062111s08qs0i06mq413",
+      "front": "cloudless",
+      "back": "(adj) không mây"
+    },
+    {
+      "id": "17970020621115tk9y69qckk414",
+      "front": "folktale",
+      "back": "(n) truyện dân gian"
+    },
+    {
+      "id": "1797002062111dza54oej1wl415",
+      "front": "traditional stories",
+      "back": "(n) truyện truyền thống"
+    },
+    {
+      "id": "1797002062111uru03pkq85416",
+      "front": "detective story",
+      "back": "(n) truyện trinh thám"
+    },
+    {
+      "id": "1797002062111veyrkw8x578417",
+      "front": "ghost story",
+      "back": "(n) truyện ma"
+    },
+    {
+      "id": "17970020621119f7aabz443418",
+      "front": "love story",
+      "back": "(n) truyện tình yêu"
+    },
+    {
+      "id": "1797002062111a1unndqfk0k419",
+      "front": "slang",
+      "back": "(n) tiếng lóng"
+    },
+    {
+      "id": "17970020621114rk2aopumsd420",
+      "front": "phrase",
+      "back": "(n) cụm từ"
+    },
+    {
+      "id": "1797002062111hfmlshdxlv6421",
+      "front": "idiom",
+      "back": "(n) thành ngữ"
+    },
+    {
+      "id": "1797002062111qzzd4xnrq4b422",
+      "front": "symbol",
+      "back": "(n) ký hiệu"
+    },
+    {
+      "id": "1797002062111x158y0mtbg423",
+      "front": "letter",
+      "back": "(n) chữ cái; lá thư"
+    },
+    {
+      "id": "1797002062111h8zvvb57np4424",
+      "front": "writing system",
+      "back": "(n) hệ thống chữ viết"
+    },
+    {
+      "id": "1797002062111vc4hwcka3bf425",
+      "front": "text messaging",
+      "back": "(n) nhắn tin"
+    },
+    {
+      "id": "1797002062111xou99y3t07p426",
+      "front": "Portuguese",
+      "back": "(n/adj) tiếng Bồ Đào Nha"
+    },
+    {
+      "id": "1797002062111rfwle4sdvs427",
+      "front": "Maori",
+      "back": "(n) tiếng Maori (New Zealand)"
+    },
+    {
+      "id": "1797002062111n779pecgtu428",
+      "front": "Spanish",
+      "back": "(n) tiếng Tây Ban Nha"
+    },
+    {
+      "id": "1797002062111o9domk8sbuh429",
+      "front": "Korean",
+      "back": "(n) tiếng Hàn"
+    },
+    {
+      "id": "1797002062111dq2wl0wzpkl430",
+      "front": "dominance",
+      "back": "(n) sự thống trị"
+    },
+    {
+      "id": "1797002062111iw5ehv2akxb431",
+      "front": "headset",
+      "back": "(n) tai nghe có mic"
+    },
+    {
+      "id": "17970020621111awt8037w5c432",
+      "front": "virtual tutor",
+      "back": "(n) gia sư ảo"
+    },
+    {
+      "id": "17970020621110mo0o6853dnh433",
+      "front": "progress",
+      "back": "(n) sự tiến bộ"
+    },
+    {
+      "id": "1797002062111ptjw4ccrni9434",
+      "front": "equipment",
+      "back": "(n) thiết bị"
+    },
+    {
+      "id": "1797002062111vs1hyfr6wd435",
+      "front": "expert",
+      "back": "(n) chuyên gia"
+    },
+    {
+      "id": "17970020621114jhlnowm6qq436",
+      "front": "project",
+      "back": "(n) dự án"
+    },
+    {
+      "id": "17970020621113h8yo05u3u7437",
+      "front": "heading",
+      "back": "(n) tiêu đề"
+    },
+    {
+      "id": "1797002062111vrjil4f3v3f438",
+      "front": "keyboard",
+      "back": "(n) bàn phím"
+    },
+    {
+      "id": "1797002062111v99td2dhn6439",
+      "front": "recorder",
+      "back": "(n) máy ghi âm"
+    },
+    {
+      "id": "179700206211160l18wqb6bk440",
+      "front": "voice",
+      "back": "(n) giọng nói"
+    },
+    {
+      "id": "17970020621110ujr3xcfaop441",
+      "front": "individually",
+      "back": "(adv) riêng lẻ"
+    },
+    {
+      "id": "1797002062111k0t5s6s8cjn442",
+      "front": "in pairs",
+      "back": "(adv) theo cặp"
+    },
+    {
+      "id": "179700206211142qmg8rr0y443",
+      "front": "in groups",
+      "back": "(adv) theo nhóm"
+    },
+    {
+      "id": "1797002062111io8thv2bifr444",
+      "front": "access",
+      "back": "(n/v) sự tiếp cận; truy cập"
+    },
+    {
+      "id": "1797002062111lo756gof6hh445",
+      "front": "band",
+      "back": "(n) ban nhạc"
+    },
+    {
+      "id": "1797002062111v1s3t5ebjuj446",
+      "front": "concert",
+      "back": "(n) buổi hòa nhạc"
+    },
+    {
+      "id": "17970020621117ofia62curr447",
+      "front": "classical music",
+      "back": "(n) nhạc cổ điển"
+    },
+    {
+      "id": "1797002062111i0pxwo1xlxk448",
+      "front": "folk",
+      "back": "(n) nhạc dân gian"
+    },
+    {
+      "id": "17970020621117jinfpqg19o449",
+      "front": "jazz",
+      "back": "(n) nhạc jazz"
+    },
+    {
+      "id": "17970020621110ggxzhrebgiu450",
+      "front": "opera",
+      "back": "(n) nhạc kịch opera"
+    },
+    {
+      "id": "17970020621111hgb4w93fd1451",
+      "front": "orchestra",
+      "back": "(n) dàn nhạc"
+    },
+    {
+      "id": "1797002062111kay3bqk7hzj452",
+      "front": "pop",
+      "back": "(n) nhạc pop"
+    },
+    {
+      "id": "1797002062111ja41ajgk6y453",
+      "front": "rock",
+      "back": "(n) nhạc rock"
+    },
+    {
+      "id": "1797002062111hs467e2ui7t455",
+      "front": "drums",
+      "back": "(n) trống"
+    },
+    {
+      "id": "1797002062111ko2748hs6w456",
+      "front": "album",
+      "back": "(n) album"
+    },
+    {
+      "id": "17970020621115yfkev0gbv457",
+      "front": "entertainment",
+      "back": "(n) giải trí"
+    },
+    {
+      "id": "17970020621113t3lruy08e9458",
+      "front": "star",
+      "back": "(n) ngôi sao"
+    },
+    {
+      "id": "1797002062111s1roe5qb42c459",
+      "front": "review",
+      "back": "(n/v) bài đánh giá; ôn tập"
+    },
+    {
+      "id": "17970020621119es91cnogt460",
+      "front": "film",
+      "back": "(n) phim"
+    },
+    {
+      "id": "17970020621115m9mld5j56k461",
+      "front": "play football",
+      "back": "(v) chơi bóng đá"
+    },
+    {
+      "id": "17970020621110is3eufo5y3k462",
+      "front": "play golf",
+      "back": "(v) chơi gôn"
+    },
+    {
+      "id": "179700206211171omy2jky8v463",
+      "front": "play rugby",
+      "back": "(v) chơi bóng bầu dục"
+    },
+    {
+      "id": "1797002062111ws2j4lbk4rs464",
+      "front": "go running",
+      "back": "(v) đi chạy bộ"
+    },
+    {
+      "id": "1797002062111zqqnceznvg466",
+      "front": "go skiing",
+      "back": "(v) đi trượt tuyết"
+    },
+    {
+      "id": "1797002062111bp8mbtdqnej467",
+      "front": "go sailing",
+      "back": "(v) đi thuyền buồm"
+    },
+    {
+      "id": "17970020621116u9l084bpiu468",
+      "front": "do judo",
+      "back": "(v) tập judo"
+    },
+    {
+      "id": "1797002062111sbzimdma7a469",
+      "front": "do yoga",
+      "back": "(v) tập yoga"
+    },
+    {
+      "id": "1797002062111qphcwez8yk470",
+      "front": "backache",
+      "back": "(n) đau lưng"
+    },
+    {
+      "id": "1797002062111kc9gvshw26471",
+      "front": "toothache",
+      "back": "(n) đau răng"
+    },
+    {
+      "id": "1797002062111g2xzwsgf6a7472",
+      "front": "headache",
+      "back": "(n) đau đầu"
+    },
+    {
+      "id": "1797002062111fr7s8y8k3473",
+      "front": "puzzle",
+      "back": "(n) câu đố"
+    },
+    {
+      "id": "17970020621118eg1lrzjxqs474",
+      "front": "majority",
+      "back": "(n) đa số"
+    },
+    {
+      "id": "1797002062111p3n1gyf1ii475",
+      "front": "chauffeur",
+      "back": "(n) tài xế riêng"
+    },
+    {
+      "id": "1797002062111y6gbpauaas476",
+      "front": "bodyguard",
+      "back": "(n) vệ sĩ"
+    },
+    {
+      "id": "17970020621115t7tgk7j3jf477",
+      "front": "nutritionist",
+      "back": "(n) chuyên gia dinh dưỡng"
+    },
+    {
+      "id": "17970020621112agnie2xkyk478",
+      "front": "counselor",
+      "back": "(n) cố vấn"
+    },
+    {
+      "id": "1797002062111k96arrg3c5479",
+      "front": "personal trainer",
+      "back": "(n) huấn luyện viên cá nhân"
+    },
+    {
+      "id": "1797002062111vu8qgulv2ta480",
+      "front": "singing coach",
+      "back": "(n) thầy dạy hát"
+    },
+    {
+      "id": "1797002062111znyl4s55if481",
+      "front": "shoemaker",
+      "back": "(n) thợ làm giày"
+    },
+    {
+      "id": "1797002062111n26m1d8pco483",
+      "front": "industry",
+      "back": "(n) ngành công nghiệp"
+    },
+    {
+      "id": "1797002062111ob6pd1k6kfe484",
+      "front": "sewing machine",
+      "back": "(n) máy khâu"
+    },
+    {
+      "id": "1797002062111yc1fmnf47qk485",
+      "front": "machine-made",
+      "back": "(adj) làm bằng máy"
+    },
+    {
+      "id": "1797002062111xkroc6forih486",
+      "front": "police officer",
+      "back": "(n) cảnh sát"
+    },
+    {
+      "id": "1797002062111cj8ttrv7jwo487",
+      "front": "farmer",
+      "back": "(n) nông dân"
+    },
+    {
+      "id": "1797002062111mlhjxxg4dzc488",
+      "front": "fisherman",
+      "back": "(n) ngư dân"
+    },
+    {
+      "id": "1797002062111e3x18zhgwjv489",
+      "front": "teacher",
+      "back": "(n) giáo viên"
+    },
+    {
+      "id": "1797002062111qiypobp31p490",
+      "front": "tutor",
+      "back": "(n) gia sư"
+    },
+    {
+      "id": "1797002062111aii23zao64p491",
+      "front": "owner",
+      "back": "(n) chủ sở hữu"
+    },
+    {
+      "id": "1797002062111nscxf82xu4g492",
+      "front": "fluently",
+      "back": "(adv) trôi chảy"
+    },
+    {
+      "id": "17970020621117lsl25h68zx493",
+      "front": "quickly",
+      "back": "(adv) nhanh chóng"
+    },
+    {
+      "id": "1797002062111c4n9kk2tt8v494",
+      "front": "slowly",
+      "back": "(adv) chậm chạp"
+    },
+    {
+      "id": "1797002062111kwkfolutejj495",
+      "front": "carefully",
+      "back": "(adv) cẩn thận"
+    },
+    {
+      "id": "1797002062111sxsbvdhiov496",
+      "front": "correctly",
+      "back": "(adv) chính xác"
+    },
+    {
+      "id": "17970020621116zh4fvx9j1r497",
+      "front": "politely",
+      "back": "(adv) lịch sự"
+    },
+    {
+      "id": "1797002062111pz0niwgijwr498",
+      "front": "happily",
+      "back": "(adv) vui vẻ"
+    },
+    {
+      "id": "1797002062111sb7e6vaonuc499",
+      "front": "nervously",
+      "back": "(adv) lo lắng"
+    },
+    {
+      "id": "1797002062111q6kj3d3zuef500",
+      "front": "confidently",
+      "back": "(adv) tự tin"
+    },
+    {
+      "id": "1797002062111ltx6i1vefbs501",
+      "front": "beautifully",
+      "back": "(adv) đẹp"
+    },
+    {
+      "id": "1797002062111bjb18vkm1pa502",
+      "front": "well",
+      "back": "(adv) giỏi, tốt"
+    },
+    {
+      "id": "1797002062111712kukv6w7l503",
+      "front": "hard",
+      "back": "(adv/adj) chăm chỉ; khó"
+    },
+    {
+      "id": "1797002062111wme2btie2hr504",
+      "front": "hardly",
+      "back": "(adv) hầu như không"
+    },
+    {
+      "id": "1797002062111bojt395g0f8505",
+      "front": "late",
+      "back": "(adv/adj) muộn"
+    },
+    {
+      "id": "17970020621113pwa8t47xzi506",
+      "front": "lately",
+      "back": "(adv) gần đây"
+    },
+    {
+      "id": "179700206211140140peqq6507",
+      "front": "early",
+      "back": "(adv/adj) sớm"
+    },
+    {
+      "id": "1797002062111e5aszostsz9508",
+      "front": "normally",
+      "back": "(adv) thông thường"
+    },
+    {
+      "id": "1797002062111um5ugo6lqhi509",
+      "front": "naturally",
+      "back": "(adv) một cách tự nhiên"
+    },
+    {
+      "id": "1797002062111s0b5zhp44ps510",
+      "front": "gratefully",
+      "back": "(adv) một cách biết ơn"
+    },
+    {
+      "id": "1797002062111xk8exqwdqt511",
+      "front": "nowadays",
+      "back": "(adv) ngày nay"
+    },
+    {
+      "id": "1797002062111lqu6tijx4hg512",
+      "front": "particularly",
+      "back": "(adv) đặc biệt là"
+    },
+    {
+      "id": "1797002062111swwn60cpu9c513",
+      "front": "although",
+      "back": "(conj) mặc dù"
+    },
+    {
+      "id": "1797002062111uc2nrlrti6514",
+      "front": "because",
+      "back": "(conj) bởi vì"
+    },
+    {
+      "id": "17970020621119bhmsqss0nc515",
+      "front": "so",
+      "back": "(conj) nên"
+    },
+    {
+      "id": "1797002062111n7sx9k7yvl516",
+      "front": "however",
+      "back": "(adv) tuy nhiên"
+    },
+    {
+      "id": "1797002062111czpkn45nhzj517",
+      "front": "moreover",
+      "back": "(adv) hơn nữa"
+    },
+    {
+      "id": "1797002062111yypr6jnjw2g518",
+      "front": "before",
+      "back": "(conj/prep) trước khi"
+    },
+    {
+      "id": "1797002062111rvhirxpoqvd519",
+      "front": "after",
+      "back": "(conj/prep) sau khi"
+    },
+    {
+      "id": "1797002062111ylb6xngk7520",
+      "front": "while",
+      "back": "(conj) trong khi"
+    },
+    {
+      "id": "1797002062111fjg35htexp521",
+      "front": "when",
+      "back": "(conj) khi"
+    },
+    {
+      "id": "179700206211176j9ss41w08522",
+      "front": "as soon as",
+      "back": "(conj) ngay khi"
+    },
+    {
+      "id": "1797002062111sutazvorxu523",
+      "front": "as long as",
+      "back": "(conj) miễn là"
+    },
+    {
+      "id": "179700206211127555gukdt9524",
+      "front": "unless",
+      "back": "(conj) trừ khi"
+    },
+    {
+      "id": "1797002062111gx8n2iwrg7r525",
+      "front": "since",
+      "back": "(conj/prep) kể từ khi; vì"
+    },
+    {
+      "id": "179700206211153uzzb2u60g526",
+      "front": "yet",
+      "back": "(adv) chưa; tuy nhiên"
+    },
+    {
+      "id": "1797002062111ahacd6qzyao527",
+      "front": "also",
+      "back": "(adv) cũng"
+    },
+    {
+      "id": "17970020621111ak5mj6kawf528",
+      "front": "too",
+      "back": "(adv) cũng; quá"
+    },
+    {
+      "id": "1797002062111dd099qeb0tf529",
+      "front": "as well",
+      "back": "(adv) cũng"
+    },
+    {
+      "id": "1797002062111qjqctumd1pb530",
+      "front": "both",
+      "back": "(det) cả hai"
+    },
+    {
+      "id": "1797002062111175c337uwgz531",
+      "front": "either",
+      "back": "(det) một trong hai"
+    },
+    {
+      "id": "1797002062111713omfgvy6m532",
+      "front": "another",
+      "back": "(det) một cái khác"
+    },
+    {
+      "id": "17970020621117nr5ipj99p7533",
+      "front": "other",
+      "back": "(det) khác"
+    },
+    {
+      "id": "1797002062111arythdpq10g534",
+      "front": "on the other hand",
+      "back": "(phr) mặt khác"
+    },
+    {
+      "id": "179700206211184q7rwz8y6j535",
+      "front": "lose touch with",
+      "back": "(phr v) mất liên lạc với"
+    },
+    {
+      "id": "17970020621110ht555qqe6qs536",
+      "front": "keep in touch",
+      "back": "(phr v) giữ liên lạc"
+    },
+    {
+      "id": "17970020621117cn7o17x1yw537",
+      "front": "get in touch with",
+      "back": "(phr v) liên lạc với"
+    },
+    {
+      "id": "1797002062111m16rod91svm538",
+      "front": "work at",
+      "back": "(phr v) làm việc ở (nơi)"
+    },
+    {
+      "id": "1797002062111hbyj82z2zc5539",
+      "front": "work for",
+      "back": "(phr v) làm việc cho (công ty)"
+    },
+    {
+      "id": "1797002062111m1g9cbvgwl8540",
+      "front": "at once",
+      "back": "(phr) ngay lập tức"
+    },
+    {
+      "id": "17970020621111wuwoq3an5c541",
+      "front": "at first",
+      "back": "(phr) lúc đầu"
+    },
+    {
+      "id": "1797002062111s4tez2h843e542",
+      "front": "at last",
+      "back": "(phr) cuối cùng"
+    },
+    {
+      "id": "17970020621116jqf4rgpp4e543",
+      "front": "break up",
+      "back": "(phr v) tan vỡ, chia tay"
+    },
+    {
+      "id": "1797002062111ybhukwx4jl9544",
+      "front": "break down",
+      "back": "(phr v) bị hỏng"
+    },
+    {
+      "id": "1797002062111jb7d4oqsbw545",
+      "front": "break out",
+      "back": "(phr v) bùng nổ"
+    },
+    {
+      "id": "1797002062111fx0u1wrlvml546",
+      "front": "depend on",
+      "back": "(phr v) phụ thuộc vào"
+    },
+    {
+      "id": "1797002062111d69jvkyg1sa547",
+      "front": "hand down",
+      "back": "(phr v) truyền lại"
+    },
+    {
+      "id": "179700206211163svs0s0x9h548",
+      "front": "get together",
+      "back": "(phr v) tụ họp"
+    },
+    {
+      "id": "1797002062111vyyk348czmj549",
+      "front": "look for",
+      "back": "(phr v) tìm kiếm"
+    },
+    {
+      "id": "17970020621115enw620dt14550",
+      "front": "look after",
+      "back": "(phr v) chăm sóc"
+    },
+    {
+      "id": "1797002062111pjpkladl5mo551",
+      "front": "look at",
+      "back": "(phr v) nhìn vào"
+    },
+    {
+      "id": "1797002062111xihpk4sakn552",
+      "front": "look forward to + V-ing",
+      "back": "(phr v) mong chờ"
+    },
+    {
+      "id": "17970020621113dgav85vl8d553",
+      "front": "take care of",
+      "back": "(phr v) chăm sóc"
+    },
+    {
+      "id": "17970020621114dqcsvmndyf554",
+      "front": "take part in",
+      "back": "(phr v) tham gia"
+    },
+    {
+      "id": "1797002062111lrqqxupnbcb555",
+      "front": "turn on",
+      "back": "(phr v) bật"
+    },
+    {
+      "id": "1797002062111k66fj3tltpr556",
+      "front": "turn off",
+      "back": "(phr v) tắt"
+    },
+    {
+      "id": "1797002062111lcm41e94sjc557",
+      "front": "come in (styles/colours)",
+      "back": "(phr v) có (nhiều mẫu/màu)"
+    },
+    {
+      "id": "1797002062111tll1vma5sfe558",
+      "front": "come back",
+      "back": "(phr v) quay lại"
+    },
+    {
+      "id": "1797002062111xulpgocv4lo559",
+      "front": "put up (a tent)",
+      "back": "(phr v) dựng (lều)"
+    },
+    {
+      "id": "1797002062111l81gz93oir560",
+      "front": "give up",
+      "back": "(phr v) từ bỏ"
+    },
+    {
+      "id": "1797002062111nql04xig9ib561",
+      "front": "give someone a lift",
+      "back": "(phr) cho ai đi nhờ xe"
+    },
+    {
+      "id": "1797002062111rrcpsrr58qc562",
+      "front": "find out",
+      "back": "(phr v) tìm ra"
+    },
+    {
+      "id": "1797002062111rizxr7x4tbs563",
+      "front": "pick up",
+      "back": "(phr v) đón, nhặt lên"
+    },
+    {
+      "id": "1797002062111wif9raey1ub564",
+      "front": "set off",
+      "back": "(phr v) khởi hành"
+    },
+    {
+      "id": "1797002062111gmqr56huhl565",
+      "front": "grow up",
+      "back": "(phr v) lớn lên"
+    },
+    {
+      "id": "1797002062111ydq78w2qe4567",
+      "front": "have a lot in common",
+      "back": "(phr) có nhiều điểm chung"
+    },
+    {
+      "id": "1797002062111t4sfzm8a4h568",
+      "front": "a wide range of",
+      "back": "(phr) nhiều loại"
+    },
+    {
+      "id": "179700206211188o94rc5yvx569",
+      "front": "large quantities of",
+      "back": "(phr) số lượng lớn"
+    },
+    {
+      "id": "17970020621117e6t4e83dfx570",
+      "front": "a pair of",
+      "back": "(phr) một đôi, một cái (quần, giày)"
+    },
+    {
+      "id": "17970020621113iqysfr7aon571",
+      "front": "as long as",
+      "back": "(phr) miễn là"
+    },
+    {
+      "id": "17970020621110834btcs9qy8572",
+      "front": "in favour of",
+      "back": "(phr) ủng hộ"
+    },
+    {
+      "id": "1797002062111b1gakm2zope573",
+      "front": "Don't get me wrong",
+      "back": "(phr) đừng hiểu lầm tôi"
+    },
+    {
+      "id": "1797002062111mxk9tx0sk4574",
+      "front": "be fond of + V-ing",
+      "back": "(phr) thích"
+    },
+    {
+      "id": "1797002062111c4ox6qymuot575",
+      "front": "be grateful for",
+      "back": "(phr) biết ơn về"
+    },
+    {
+      "id": "17970020621113pajcxsbucy576",
+      "front": "be allowed to",
+      "back": "(phr) được phép"
+    },
+    {
+      "id": "17970020621112wfs4aaefov577",
+      "front": "be permitted to",
+      "back": "(phr) được phép"
+    },
+    {
+      "id": "1797002062112nfbeb53um6578",
+      "front": "prohibit someone from + V-ing",
+      "back": "(phr) cấm ai làm gì"
+    },
+    {
+      "id": "1797002062112slla4ega96o579",
+      "front": "allow someone to + V",
+      "back": "(phr) cho phép ai làm gì"
+    },
+    {
+      "id": "17970020621122jwmsrekwyf580",
+      "front": "be amazed by",
+      "back": "(phr) kinh ngạc vì"
+    },
+    {
+      "id": "1797002062112gvmvt6zsdoh581",
+      "front": "be interested in",
+      "back": "(phr) quan tâm đến"
+    },
+    {
+      "id": "17970020621126dknrc92k0k582",
+      "front": "be good at",
+      "back": "(phr) giỏi về"
+    },
+    {
+      "id": "1797002062112rpfnenr69x583",
+      "front": "be afraid of",
+      "back": "(phr) sợ"
+    },
+    {
+      "id": "1797002062112mt57uvmcwh584",
+      "front": "be scared of",
+      "back": "(phr) sợ"
+    },
+    {
+      "id": "1797002062112i84cidpabi585",
+      "front": "be proud of",
+      "back": "(phr) tự hào về"
+    },
+    {
+      "id": "17970020621122xguv6op0ph586",
+      "front": "be different from",
+      "back": "(phr) khác với"
+    },
+    {
+      "id": "1797002062112rxuayp9zhck587",
+      "front": "talk on the phone",
+      "back": "(phr) nói chuyện qua điện thoại"
+    },
+    {
+      "id": "179700206211272qz0c5wm0g588",
+      "front": "talk about",
+      "back": "(phr v) nói về"
+    },
+    {
+      "id": "1797002062112xmacq8g37mq589",
+      "front": "cold weather",
+      "back": "(phr) thời tiết lạnh"
+    },
+    {
+      "id": "1797002062112xph5zv0y9bn590",
+      "front": "on time",
+      "back": "(phr) đúng giờ"
+    },
+    {
+      "id": "17970020621121glgoxjozsl591",
+      "front": "in time",
+      "back": "(phr) kịp lúc"
+    },
+    {
+      "id": "17970020621126ewrcjuls6q592",
+      "front": "save time",
+      "back": "(phr) tiết kiệm thời gian"
+    },
+    {
+      "id": "17970020621124nqncjv95pf593",
+      "front": "spend time",
+      "back": "(phr) dành thời gian"
+    },
+    {
+      "id": "179700206211237okxc352ut594",
+      "front": "get a taxi",
+      "back": "(phr) bắt taxi"
+    },
+    {
+      "id": "1797002062112qfi68rv0lab595",
+      "front": "get angry",
+      "back": "(phr) nổi giận"
+    },
+    {
+      "id": "1797002062112j3aj6fqt27596",
+      "front": "get a letter",
+      "back": "(phr) nhận thư"
+    },
+    {
+      "id": "1797002062112s7448wj66g8597",
+      "front": "get to",
+      "back": "(phr v) đến"
+    },
+    {
+      "id": "17970020621123h80k0srj7x598",
+      "front": "take a photo",
+      "back": "(phr) chụp ảnh"
+    },
+    {
+      "id": "1797002062112xwwed1g2u1599",
+      "front": "take a taxi",
+      "back": "(phr) đi taxi"
+    },
+    {
+      "id": "179700206211262enzo419i2600",
+      "front": "take medicine",
+      "back": "(phr) uống thuốc"
+    },
+    {
+      "id": "1797002062112wftwk81q209601",
+      "front": "take an umbrella",
+      "back": "(phr) mang ô"
+    },
+    {
+      "id": "1797002062112wumtvxh8b602",
+      "front": "tell the truth",
+      "back": "(phr) nói sự thật"
+    },
+    {
+      "id": "1797002062112i6vdniy4k7r603",
+      "front": "tell a story",
+      "back": "(phr) kể chuyện"
+    },
+    {
+      "id": "1797002062112lum0ukkxpae604",
+      "front": "say hello",
+      "back": "(phr) chào"
+    },
+    {
+      "id": "179700206211245eeyu95q34605",
+      "front": "say sorry",
+      "back": "(phr) xin lỗi"
+    },
+    {
+      "id": "1797002062112tvpwz61g6dh606",
+      "front": "most people",
+      "back": "(phr) hầu hết mọi người"
+    },
+    {
+      "id": "1797002062112my4ehlul66607",
+      "front": "most of the time",
+      "back": "(phr) phần lớn thời gian"
+    },
+    {
+      "id": "1797002062112rk3ot3f7vf8608",
+      "front": "by far",
+      "back": "(phr) cho đến nay (nhấn mạnh)"
+    },
+    {
+      "id": "1797002062112zernoehaqt609",
+      "front": "for ages",
+      "back": "(phr) rất lâu"
+    },
+    {
+      "id": "17970020621122kq0582fufd610",
+      "front": "by the time",
+      "back": "(phr) vào lúc mà"
+    },
+    {
+      "id": "17970020621129uj7pyta0x7611",
+      "front": "used to + V",
+      "back": "(phr) đã từng"
+    },
+    {
+      "id": "1797002062112gof7kczejo612",
+      "front": "How often...?",
+      "back": "(phr) bao lâu một lần? (đáp: twice a month)"
+    },
+    {
+      "id": "1797002062112qwnvnem6m4h613",
+      "front": "How long...?",
+      "back": "(phr) bao lâu? (đáp: for ten years)"
+    },
+    {
+      "id": "1797002062112q9m1f73kcxk614",
+      "front": "How many...?",
+      "back": "(phr) bao nhiêu (đếm được)?"
+    },
+    {
+      "id": "1797002062112m1tihvbkwlf615",
+      "front": "How much...?",
+      "back": "(phr) bao nhiêu (không đếm được/giá)?"
+    },
+    {
+      "id": "17970020621123phq2t1aqnc616",
+      "front": "How...?",
+      "back": "(phr) bằng cách nào? (đáp: by bus)"
+    },
+    {
+      "id": "1797002062112qm26k6rbfl617",
+      "front": "What's the matter?",
+      "back": "(phr) có chuyện gì vậy?"
+    },
+    {
+      "id": "1797002062112e6ifh3rvw55618",
+      "front": "I've got a headache.",
+      "back": "(phr) tôi bị đau đầu."
+    },
+    {
+      "id": "17970020621123jgfkielif6619",
+      "front": "Do you mind if I...?",
+      "back": "(phr) bạn có phiền nếu tôi...?"
+    },
+    {
+      "id": "1797002062112wdb2lrx8xi620",
+      "front": "No, go ahead.",
+      "back": "(phr) không, cứ tự nhiên."
+    },
+    {
+      "id": "179700206211246axh62hc89621",
+      "front": "Sorry, I'd rather you didn't.",
+      "back": "(phr) xin lỗi, tôi mong bạn đừng."
+    },
+    {
+      "id": "1797002062112iam2744zbnr622",
+      "front": "Would you like to...?",
+      "back": "(phr) bạn có muốn... không?"
+    },
+    {
+      "id": "1797002062112i9t9hx42i7m623",
+      "front": "I'd love to, thanks.",
+      "back": "(phr) tôi rất muốn, cảm ơn."
+    },
+    {
+      "id": "1797002062112ly2ckcz272624",
+      "front": "Why don't we get together?",
+      "back": "(phr) sao ta không gặp nhau nhỉ?"
+    },
+    {
+      "id": "1797002062112v2tj5fp6bfr625",
+      "front": "I need to check with my husband first.",
+      "back": "(phr) tôi cần hỏi chồng trước."
+    },
+    {
+      "id": "1797002062112ryp1bx16roo626",
+      "front": "Did I ever tell you about...?",
+      "back": "(phr) tôi đã bao giờ kể bạn nghe về... chưa?"
+    },
+    {
+      "id": "1797002062112h835m5j84y7628",
+      "front": "Congratulations!",
+      "back": "(phr) chúc mừng!"
+    },
+    {
+      "id": "1797002062112mobdfmtc4p629",
+      "front": "How lovely!",
+      "back": "(phr) thật đáng yêu!"
+    },
+    {
+      "id": "1797002062112tmvxhe0o4s630",
+      "front": "That's too bad.",
+      "back": "(phr) tiếc quá."
+    },
+    {
+      "id": "179700206211272mnwg0rltq631",
+      "front": "I'm sorry to hear that.",
+      "back": "(phr) tôi tiếc khi nghe điều đó."
+    },
+    {
+      "id": "17970020621127cvcyu93b8g632",
+      "front": "Never mind.",
+      "back": "(phr) đừng bận tâm."
+    },
+    {
+      "id": "1797002062112j3nsbc4xyr633",
+      "front": "You're welcome.",
+      "back": "(phr) không có chi."
+    },
+    {
+      "id": "1797002062112aac8ax0zbj4634",
+      "front": "That's all right. / No problem.",
+      "back": "(phr) không sao đâu."
+    },
+    {
+      "id": "1797002062112f6fxve5fpzg635",
+      "front": "Excuse me.",
+      "back": "(phr) xin lỗi (làm phiền)."
+    },
+    {
+      "id": "17970020621127enk6wimab9636",
+      "front": "Can I try it on?",
+      "back": "(phr) tôi thử được không?"
+    },
+    {
+      "id": "1797002062112n0fbt6i8y9c637",
+      "front": "What size are you?",
+      "back": "(phr) bạn mặc cỡ nào?"
+    },
+    {
+      "id": "17970020621122nfpqazvkkp638",
+      "front": "It looks really good on you.",
+      "back": "(phr) nó trông rất hợp với bạn."
+    },
+    {
+      "id": "1797002062112wv84wvj3ebj639",
+      "front": "Is breakfast included?",
+      "back": "(phr) bữa sáng đã bao gồm chưa?"
+    },
+    {
+      "id": "1797002062112neutm187yk640",
+      "front": "I'd like to check in.",
+      "back": "(phr) tôi muốn nhận phòng."
+    },
+    {
+      "id": "1797002062112nt921oolc3641",
+      "front": "Could you tell me the way to...?",
+      "back": "(phr) bạn chỉ giúp đường đến... được không?"
+    },
+    {
+      "id": "1797002062112y9rop94g0wd642",
+      "front": "Sure, go straight and turn left.",
+      "back": "(phr) được, đi thẳng rồi rẽ trái."
+    },
+    {
+      "id": "1797002062112fr3afo9qndm643",
+      "front": "Much better, thanks.",
+      "back": "(phr) khá hơn nhiều rồi, cảm ơn."
+    },
+    {
+      "id": "1797002062112a2ayn6grjbo644",
+      "front": "Just one.",
+      "back": "(phr) chỉ một thôi."
+    },
+    {
+      "id": "1797002062112bkzt88m952l645",
+      "front": "Not much really.",
+      "back": "(phr) thật ra không nhiều."
+    },
+    {
+      "id": "1797002062112b22oon62d1w646",
+      "front": "What do you need to get?",
+      "back": "(phr) bạn cần mua gì?"
+    },
+    {
+      "id": "1797002062112idj466o1jn647",
+      "front": "Maybe this one. It's bigger.",
+      "back": "(phr) có lẽ cái này, nó to hơn."
+    },
+    {
+      "id": "17970020621125rg0omh1ylm648",
+      "front": "Please insert the security code.",
+      "back": "(phr) vui lòng nhập mã bảo mật."
+    },
+    {
+      "id": "1797002062112m2yubeb2oi9649",
+      "front": "order of adjectives",
+      "back": "(n) thứ tự tính từ: ý kiến - kích cỡ - tính chất - màu - chất liệu - danh từ"
+    },
+    {
+      "id": "1797002062112o8zdkhv5otf650",
+      "front": "a blue silk tie",
+      "back": "(ex) màu đứng trước chất liệu"
+    },
+    {
+      "id": "17970020621128jmnuiyn4y651",
+      "front": "shiny black shoes",
+      "back": "(ex) tính chất trước màu"
+    },
+    {
+      "id": "179700206211208ih6aqyd8vj652",
+      "front": "a red wool scarf",
+      "back": "(ex) màu trước chất liệu"
+    },
+    {
+      "id": "1797002062112wkmzboagbcf653",
+      "front": "one / ones",
+      "back": "(pron) cái/những cái (thay danh từ)"
+    },
+    {
+      "id": "1797002062112jvuk5mzwm4r654",
+      "front": "a bigger one",
+      "back": "(ex) một cái lớn hơn"
+    },
+    {
+      "id": "1797002062112dkeog1dncdb655",
+      "front": "some new ones",
+      "back": "(ex) vài cái mới"
+    },
+    {
+      "id": "17970020621126fd7cb0sf36656",
+      "front": "mine, yours, his, hers, ours, theirs",
+      "back": "(pron) đại từ sở hữu"
+    },
+    {
+      "id": "179700206211273tkichynbt657",
+      "front": "my, your, his, her, our, their",
+      "back": "(adj) tính từ sở hữu"
+    },
+    {
+      "id": "1797002062112sgk0vbllxeo658",
+      "front": "me, you, him, her, it, us, them",
+      "back": "(pron) đại từ tân ngữ"
+    },
+    {
+      "id": "1797002062112ox7xl67k4g659",
+      "front": "try them on",
+      "back": "(ex) thử chúng (đại từ xen giữa cụm động từ)"
+    },
+    {
+      "id": "1797002062112o4mm08rzsvj660",
+      "front": "Hiện tại đơn - công thức",
+      "back": "(ngữ pháp) S + V(s/es); phủ định: don't/doesn't + V"
+    },
+    {
+      "id": "1797002062112yf6yktvd6a8661",
+      "front": "Hiện tại đơn - dấu hiệu",
+      "back": "(ngữ pháp) always, usually, often, sometimes, rarely, never, every day, once a week"
+    },
+    {
+      "id": "1797002062112rtnijgdoqpa662",
+      "front": "Hiện tại đơn - ví dụ",
+      "back": "(ex) He rarely catches a bus. (he + V-s)"
+    },
+    {
+      "id": "17970020621129y8q21lv57b663",
+      "front": "Hiện tại tiếp diễn - công thức",
+      "back": "(ngữ pháp) am/is/are + V-ing"
+    },
+    {
+      "id": "1797002062112jkfjzlkb87664",
+      "front": "Hiện tại tiếp diễn - dấu hiệu",
+      "back": "(ngữ pháp) now, at the moment, today, Look!, Listen!, these days"
+    },
+    {
+      "id": "17970020621126xejds46dzo665",
+      "front": "Hiện tại tiếp diễn - ví dụ",
+      "back": "(ex) It is raining now."
+    },
+    {
+      "id": "17970020621125hgbhg6r8rg666",
+      "front": "Quá khứ đơn - công thức",
+      "back": "(ngữ pháp) V2/-ed; phủ định: didn't + V; câu hỏi: Did + S + V?"
+    },
+    {
+      "id": "1797002062112sbpj3dod08g667",
+      "front": "Quá khứ đơn - dấu hiệu",
+      "back": "(ngữ pháp) yesterday, last night/week/year, ago, in 2019, when I was young"
+    },
+    {
+      "id": "1797002062112g7xkbhbcov9668",
+      "front": "Quá khứ đơn - ví dụ",
+      "back": "(ex) She went to New York last month."
+    },
+    {
+      "id": "1797002062112p09ptxq40b669",
+      "front": "Quá khứ tiếp diễn - công thức",
+      "back": "(ngữ pháp) was/were + V-ing"
+    },
+    {
+      "id": "1797002062112vxe6bs0mdao670",
+      "front": "Quá khứ tiếp diễn - dấu hiệu",
+      "back": "(ngữ pháp) while, when, at 8 p.m. yesterday, as"
+    },
+    {
+      "id": "179700206211219fcgwt8akb671",
+      "front": "Quá khứ tiếp diễn - ví dụ",
+      "back": "(ex) I was cooking when the phone rang. (hành động xen vào dùng quá khứ đơn)"
+    },
+    {
+      "id": "1797002062112106z9znr005c672",
+      "front": "Hiện tại hoàn thành - công thức",
+      "back": "(ngữ pháp) have/has + V3"
+    },
+    {
+      "id": "1797002062112pk67e6fxy3k673",
+      "front": "Hiện tại hoàn thành - dấu hiệu",
+      "back": "(ngữ pháp) for, since, ever, never, just, already, yet, so far, three times, recently"
+    },
+    {
+      "id": "1797002062112jhn3ujkij5674",
+      "front": "Hiện tại hoàn thành - ví dụ",
+      "back": "(ex) I have lived here for ten years."
+    },
+    {
+      "id": "1797002062112391zgfpms3b675",
+      "front": "Quá khứ hoàn thành - công thức",
+      "back": "(ngữ pháp) had + V3"
+    },
+    {
+      "id": "17970020621128k4m89f9wnp676",
+      "front": "Quá khứ hoàn thành - dấu hiệu",
+      "back": "(ngữ pháp) before, after, by the time, hành động xảy ra trước một hành động quá khứ khác"
+    },
+    {
+      "id": "1797002062112x00mlba8qfd677",
+      "front": "Quá khứ hoàn thành - ví dụ",
+      "back": "(ex) She had bought the dress before he invited her."
+    },
+    {
+      "id": "1797002062112tsf1wz0knrr678",
+      "front": "Tương lai đơn - công thức",
+      "back": "(ngữ pháp) will + V"
+    },
+    {
+      "id": "1797002062112qteulhuq5z679",
+      "front": "Tương lai đơn - dấu hiệu",
+      "back": "(ngữ pháp) tomorrow, next week, in 2030, I think, probably"
+    },
+    {
+      "id": "17970020621129g773jhjipv680",
+      "front": "be going to - công thức",
+      "back": "(ngữ pháp) am/is/are going to + V (dự định, kế hoạch)"
+    },
+    {
+      "id": "1797002062112nsdrq7tbobo681",
+      "front": "Hiện tại đơn vs tiếp diễn",
+      "back": "(ngữ pháp) thói quen: hiện tại đơn; đang diễn ra: tiếp diễn"
+    },
+    {
+      "id": "17970020621128r4e0t4syi682",
+      "front": "Quá khứ đơn vs hiện tại hoàn thành",
+      "back": "(ngữ pháp) có mốc thời gian (yesterday, ago) = quá khứ đơn; không có mốc, có số lần/ever/never = hiện tại hoàn thành"
+    },
+    {
+      "id": "1797002062112utoe1bhsbih683",
+      "front": "ago",
+      "back": "(ngữ pháp) chỉ đi với quá khứ đơn, không đi với hiện tại hoàn thành"
+    },
+    {
+      "id": "1797002062112lw87ie27jz684",
+      "front": "for",
+      "back": "(ngữ pháp) + khoảng thời gian (for ten years, for two hours)"
+    },
+    {
+      "id": "1797002062112u8zwyp8vfu685",
+      "front": "since",
+      "back": "(ngữ pháp) + mốc thời gian (since 2018, since Monday) hoặc since + mệnh đề quá khứ đơn"
+    },
+    {
+      "id": "1797002062112vip24lw03qb686",
+      "front": "have been to",
+      "back": "(ngữ pháp) đã từng đến và đã quay về"
+    },
+    {
+      "id": "1797002062112t7wvo62iz8g687",
+      "front": "have gone to",
+      "back": "(ngữ pháp) đã đi và chưa về"
+    },
+    {
+      "id": "1797002062112idmmrf7tie8688",
+      "front": "The first time...",
+      "back": "(ngữ pháp) = I have never ... before"
+    },
+    {
+      "id": "1797002062112df1cddt783a689",
+      "front": "The last time I saw him was in 2020.",
+      "back": "(ngữ pháp) = I haven't seen him since 2020"
+    },
+    {
+      "id": "1797002062112ns52kd67a0m690",
+      "front": "I haven't seen him for three years.",
+      "back": "(ngữ pháp) = I last saw him three years ago"
+    },
+    {
+      "id": "1797002062112yej46giwfvg691",
+      "front": "sau trợ động từ / modal",
+      "back": "(ngữ pháp) dùng động từ nguyên mẫu: doesn't like, can swim, will go"
+    },
+    {
+      "id": "1797002062112eqosawnalou692",
+      "front": "decide / want / hope / plan + to V",
+      "back": "(ngữ pháp) decided to live"
+    },
+    {
+      "id": "1797002062112emdx6jfd3aq693",
+      "front": "mind / enjoy / finish / avoid / hate / love / like + V-ing",
+      "back": "(ngữ pháp) Would you mind waiting?"
+    },
+    {
+      "id": "1797002062112wmzfjkqqfnn694",
+      "front": "let / make + V nguyên mẫu",
+      "back": "(ngữ pháp) She let me go."
+    },
+    {
+      "id": "1797002062112p9d723x3qlb695",
+      "front": "suggest + V-ing",
+      "back": "(ngữ pháp) suggested going out = Why don't we go out?"
+    },
+    {
+      "id": "179700206211231yxvjtu6ru696",
+      "front": "be fond of + V-ing",
+      "back": "(ngữ pháp) thích làm gì"
+    },
+    {
+      "id": "17970020621120zdue3xxxil697",
+      "front": "allow someone to + V",
+      "back": "(ngữ pháp) cho phép ai làm gì"
+    },
+    {
+      "id": "1797002062112axybio29v3g698",
+      "front": "prohibit someone from + V-ing",
+      "back": "(ngữ pháp) cấm ai làm gì"
+    },
+    {
+      "id": "1797002062112k1z5487or5699",
+      "front": "so + adj / such + (a) adj + N",
+      "back": "(ngữ pháp) so boring / such a boring film"
+    },
+    {
+      "id": "17970020621120muiz93edtca700",
+      "front": "too + adj + to V",
+      "back": "(ngữ pháp) quá... đến nỗi không thể"
+    },
+    {
+      "id": "1797002062112mrlw8hf52c701",
+      "front": "enough",
+      "back": "(ngữ pháp) adj + enough; enough + N"
+    },
+    {
+      "id": "1797002062112ipa8mxl9ro702",
+      "front": "There is no + N",
+      "back": "(ngữ pháp) = There isn't any + N"
+    },
+    {
+      "id": "179700206211221he4yqj6of703",
+      "front": "not any = no",
+      "back": "(ngữ pháp) I don't have any money = I have no money"
+    },
+    {
+      "id": "17970020621125abikjndpw3704",
+      "front": "any more",
+      "back": "(ngữ pháp) đi với câu phủ định: It isn't raining any more"
+    },
+    {
+      "id": "17970020621127jjrpjdrakj705",
+      "front": "some / any",
+      "back": "(ngữ pháp) some: khẳng định; any: phủ định, nghi vấn"
+    },
+    {
+      "id": "17970020621126occa4ye0cx706",
+      "front": "much / a little",
+      "back": "(ngữ pháp) + danh từ không đếm được"
+    },
+    {
+      "id": "179700206211231ifuhjowzi707",
+      "front": "many / a few",
+      "back": "(ngữ pháp) + danh từ đếm được"
+    },
+    {
+      "id": "17970020621122jjskwxd7qr708",
+      "front": "danh từ không đếm được",
+      "back": "(ngữ pháp) information, advice, furniture, homework, news, luggage: không thêm -s"
+    },
+    {
+      "id": "1797002062112c1yoqhblj47709",
+      "front": "tell",
+      "back": "(ngữ pháp) tell + người + nội dung (tell me)"
+    },
+    {
+      "id": "17970020621125e9p1yiryfb710",
+      "front": "say",
+      "back": "(ngữ pháp) say + nội dung (say that...), không cần tân ngữ người"
+    },
+    {
+      "id": "1797002062112rf1qq0reipe711",
+      "front": "drive vs ride",
+      "back": "(ngữ pháp) drive: ô tô; ride: xe đạp, xe máy, ngựa"
+    },
+    {
+      "id": "17970020621129qw4j9g8pdj712",
+      "front": "Bị động - công thức",
+      "back": "(ngữ pháp) O + be + V3 + (by S)"
+    },
+    {
+      "id": "1797002062112dyh3fbkha3h713",
+      "front": "Bị động hiện tại đơn",
+      "back": "(ngữ pháp) am/is/are + V3: English is spoken here."
+    },
+    {
+      "id": "17970020621128smcer2jemp714",
+      "front": "Bị động quá khứ đơn",
+      "back": "(ngữ pháp) was/were + V3: The window was broken."
+    },
+    {
+      "id": "1797002062112komy099ti7715",
+      "front": "Bị động hiện tại hoàn thành",
+      "back": "(ngữ pháp) has/have been + V3"
+    },
+    {
+      "id": "1797002062112cif49q1gqkr716",
+      "front": "Bị động tương lai",
+      "back": "(ngữ pháp) will be + V3"
+    },
+    {
+      "id": "17970020621120w4mxjuoamck717",
+      "front": "Bị động với modal",
+      "back": "(ngữ pháp) can/must/should be + V3"
+    },
+    {
+      "id": "1797002062112an0ub7my4l4718",
+      "front": "People + V → bị động",
+      "back": "(ngữ pháp) People speak French = French is spoken"
+    },
+    {
+      "id": "17970020621121ybdq0wdko5719",
+      "front": "nội động từ",
+      "back": "(ngữ pháp) happen, arrive, go, die: không có bị động"
+    },
+    {
+      "id": "1797002062112od8q2ipduu720",
+      "front": "Tường thuật - nguyên tắc",
+      "back": "(ngữ pháp) lùi một thì, đổi đại từ, đổi trạng từ thời gian/nơi chốn"
+    },
+    {
+      "id": "1797002062112tl2836li18721",
+      "front": "am/is → was",
+      "back": "(ngữ pháp) tường thuật"
+    },
+    {
+      "id": "17970020621129csbywix07k722",
+      "front": "are → were",
+      "back": "(ngữ pháp) tường thuật"
+    },
+    {
+      "id": "17970020621125vblgnh52uy723",
+      "front": "V hiện tại → V quá khứ",
+      "back": "(ngữ pháp) tường thuật"
+    },
+    {
+      "id": "1797002062112gpl1nlgnags724",
+      "front": "V quá khứ đơn / hiện tại hoàn thành → had + V3",
+      "back": "(ngữ pháp) tường thuật"
+    },
+    {
+      "id": "179700206211275z7fcog3r725",
+      "front": "will → would",
+      "back": "(ngữ pháp) tường thuật"
+    },
+    {
+      "id": "17970020621128mrgtdf13ex726",
+      "front": "can → could",
+      "back": "(ngữ pháp) tường thuật"
+    },
+    {
+      "id": "1797002062112wb4pgrlo1fd727",
+      "front": "must → had to",
+      "back": "(ngữ pháp) tường thuật"
+    },
+    {
+      "id": "1797002062112zmp1bcohq7o728",
+      "front": "now → then",
+      "back": "(ngữ pháp) trạng từ trong tường thuật"
+    },
+    {
+      "id": "1797002062112nl3facbrnd729",
+      "front": "today → that day",
+      "back": "(ngữ pháp) trạng từ trong tường thuật"
+    },
+    {
+      "id": "1797002062112cjuu861ox3e730",
+      "front": "tomorrow → the next day",
+      "back": "(ngữ pháp) trạng từ trong tường thuật"
+    },
+    {
+      "id": "1797002062112v8p8obt12p731",
+      "front": "yesterday → the day before",
+      "back": "(ngữ pháp) trạng từ trong tường thuật"
+    },
+    {
+      "id": "1797002062112mffzz7lpf2732",
+      "front": "ago → before",
+      "back": "(ngữ pháp) trạng từ trong tường thuật"
+    },
+    {
+      "id": "1797002062112672epy8orba733",
+      "front": "here → there; this → that",
+      "back": "(ngữ pháp) trong tường thuật"
+    },
+    {
+      "id": "17970020621128fnle5kzuti734",
+      "front": "Tường thuật Yes/No",
+      "back": "(ngữ pháp) asked if/whether + S + V (không đảo ngữ)"
+    },
+    {
+      "id": "1797002062112c49v10hcb1u735",
+      "front": "Tường thuật Wh-",
+      "back": "(ngữ pháp) asked where I lived (không đảo ngữ)"
+    },
+    {
+      "id": "1797002062112irti2azl3w736",
+      "front": "Tường thuật mệnh lệnh",
+      "back": "(ngữ pháp) told me to open the door"
+    },
+    {
+      "id": "1797002062112msz86xdfzn737",
+      "front": "must",
+      "back": "(ngữ pháp) bắt buộc"
+    },
+    {
+      "id": "179700206211242lqiwm7o3b738",
+      "front": "mustn't",
+      "back": "(ngữ pháp) cấm"
+    },
+    {
+      "id": "179700206211231625wi52gp739",
+      "front": "have to",
+      "back": "(ngữ pháp) bắt buộc (do quy định)"
+    },
+    {
+      "id": "179700206211227wynyl30xhh740",
+      "front": "don't have to / needn't",
+      "back": "(ngữ pháp) không cần (không bắt buộc)"
+    },
+    {
+      "id": "1797002062112wpt423pth4l741",
+      "front": "should",
+      "back": "(ngữ pháp) nên"
+    },
+    {
+      "id": "1797002062112llws84xvin742",
+      "front": "shouldn't",
+      "back": "(ngữ pháp) không nên"
+    },
+    {
+      "id": "17970020621129poc7o80e4k743",
+      "front": "can / can't",
+      "back": "(ngữ pháp) có thể / không thể, không được phép"
+    },
+    {
+      "id": "1797002062112bus3immrs89744",
+      "front": "could / couldn't",
+      "back": "(ngữ pháp) quá khứ của can (khả năng)"
+    },
+    {
+      "id": "1797002062112lf5pzs6q96g745",
+      "front": "may / might",
+      "back": "(ngữ pháp) có thể (khả năng)"
+    },
+    {
+      "id": "1797002062112t31wkc2oc7q746",
+      "front": "not necessary / no need",
+      "back": "(ngữ pháp) = don't have to"
+    },
+    {
+      "id": "1797002062112sy89zqteh1747",
+      "front": "So sánh hơn - tính từ ngắn",
+      "back": "(ngữ pháp) adj-er than: taller than, cheaper than"
+    },
+    {
+      "id": "1797002062112a7wm1ttcnz748",
+      "front": "So sánh hơn - tính từ dài",
+      "back": "(ngữ pháp) more + adj + than: more expensive than"
+    },
+    {
+      "id": "1797002062112fucav4wmykh749",
+      "front": "So sánh nhất - tính từ ngắn",
+      "back": "(ngữ pháp) the + adj-est: the tallest"
+    },
+    {
+      "id": "1797002062112jrg3r0of04750",
+      "front": "So sánh nhất - tính từ dài",
+      "back": "(ngữ pháp) the most + adj: the most beautiful"
+    },
+    {
+      "id": "17970020621124tqnrruz9zl751",
+      "front": "Bất quy tắc",
+      "back": "(ngữ pháp) good - better - best; bad - worse - worst; far - further - furthest"
+    },
+    {
+      "id": "1797002062112tq2e1yohvk752",
+      "front": "tận cùng -y",
+      "back": "(ngữ pháp) happy - happier - happiest"
+    },
+    {
+      "id": "1797002062112jl1jag1c1ii753",
+      "front": "gấp đôi phụ âm cuối",
+      "back": "(ngữ pháp) big - bigger - biggest"
+    },
+    {
+      "id": "17970020621123z69y5bjn7e754",
+      "front": "dấu hiệu so sánh hơn",
+      "back": "(ngữ pháp) than; much / a lot / far + so sánh hơn"
+    },
+    {
+      "id": "17970020621129orzmmrmiiu755",
+      "front": "dấu hiệu so sánh nhất",
+      "back": "(ngữ pháp) the + ever / in / of + nhóm / one of the + số nhiều"
+    },
+    {
+      "id": "17970020621128lookh2up8c756",
+      "front": "Từ loại - quy tắc 1",
+      "back": "(ngữ pháp) liền sau chỗ trống là danh từ → chọn tính từ"
+    },
+    {
+      "id": "1797002062112wccicpb3sh757",
+      "front": "Từ loại - quy tắc 2",
+      "back": "(ngữ pháp) liền sau chỗ trống là V3 → chọn trạng từ (well known)"
+    },
+    {
+      "id": "17970020621124aa5q7jgrym758",
+      "front": "Từ loại - quy tắc 3",
+      "back": "(ngữ pháp) sau a/the/his/your/more/no, không có danh từ liền sau → danh từ"
+    },
+    {
+      "id": "17970020621128wq3p9urjc4759",
+      "front": "Từ loại - quy tắc 4",
+      "back": "(ngữ pháp) sau động từ nối (be, look, feel, seem, become, sound, taste, smell) → tính từ"
+    },
+    {
+      "id": "17970020621122xmkyrgs5od760",
+      "front": "Từ loại - quy tắc 5",
+      "back": "(ngữ pháp) sau động từ thường → trạng từ"
+    },
+    {
+      "id": "17970020621127sqwksrd7bu761",
+      "front": "đuôi danh từ",
+      "back": "(ngữ pháp) -tion, -ment, -ness, -ity, -ance, -er/-or, -ship"
+    },
+    {
+      "id": "1797002062112d10ms2tt12t762",
+      "front": "đuôi tính từ",
+      "back": "(ngữ pháp) -ful, -less, -ous, -able, -ive, -al, -ic, -y"
+    },
+    {
+      "id": "179700206211254ja7fctcf763",
+      "front": "đuôi trạng từ",
+      "back": "(ngữ pháp) tính từ + -ly"
+    },
+    {
+      "id": "1797002062112o963lkbzvwn764",
+      "front": "tính từ đuôi -ly",
+      "back": "(ngữ pháp) friendly, lovely, lonely, likely, elderly"
+    },
+    {
+      "id": "17970020621126ecqv5pors9765",
+      "front": "trạng từ không đuôi -ly",
+      "back": "(ngữ pháp) fast, hard, late, early, well"
+    },
+    {
+      "id": "17970020621122ei68re22xv766",
+      "front": "Hỏi đáp Do you mind...?",
+      "back": "(ngữ pháp) No = đồng ý; Yes = từ chối"
+    },
+    {
+      "id": "179700206211256u6wpsa37767",
+      "front": "Lỗi hay gặp",
+      "back": "(ngữ pháp) doesn't likes ✗; the most tall ✗; informations ✗; since ten years ✗; it start (quá khứ) ✗"
+    }
+  ]
+}
